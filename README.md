@@ -2,10 +2,6 @@
 
 **University of Washington Bothell | Winter 2027 | 5 credits**
 
-> From a real problem to software people can use and depend on.
-
-**Working syllabus:** The schedule, grading details, and course policies are being finalized.
-
 ## Course information
 
 | | |
