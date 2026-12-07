@@ -29,8 +29,6 @@ Software engineering provides the skills to turn that demo into a product: findi
 
 The course covers the processes, tools, and teamwork behind building software: understanding users, defining requirements, planning work, writing and testing code, reviewing changes, and delivering and operating a product. These practices help teams build the right solution and keep it useful as needs change.
 
-A final team project brings these practices together.
-
 ## What is software engineering?
 
 ### UW Bothell’s perspective
