@@ -125,7 +125,7 @@ Classes combine discussion and hands-on practice. Guest lectures are planned and
 
 | Week | Dates | Topics |
 |---|---|---|
-| 1 | Jan 5, 7 | Course overview, 1-Day Startup, and process modeling |
+| 1 | Jan 5, 7 | Course overview, One-Day Startup Tour, and process modeling |
 | 2 | Jan 12, 14 | Programming setup, Git, GitHub, pull requests, and code review |
 | 3 | Jan 19, 21 | User discovery, requirements, project management, and lifecycle models |
 | 4 | Jan 26, 28 | Project management guest lecture, testing, and advanced testing |
