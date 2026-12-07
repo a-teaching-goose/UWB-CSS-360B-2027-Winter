@@ -1,4 +1,4 @@
-# CSS 360 B: Software Engineering
+# CSS 360 B: Software Engineering — Winter 2027
 
 ## Quick reference
 
