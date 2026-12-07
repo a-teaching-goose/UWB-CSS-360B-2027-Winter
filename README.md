@@ -4,7 +4,7 @@
 
 > From a real problem to software people can use and depend on.
 
-**Working syllabus:** Grading, policies, course materials, guest lectures, and the final exam time may change.
+**Working syllabus:** The schedule, grading details, and course policies are being finalized.
 
 ## Course information
 
@@ -15,9 +15,6 @@
 | **Instructor** | Peng Du ([LinkedIn](https://www.linkedin.com/in/peng-du-ph-d-14b0a11b), [Rate My Professor](https://www.ratemyprofessors.com/professor/2704152)) |
 | **Email** | pengdu@uw.edu |
 | **Office hours** | Tuesdays and Thursdays, 7:15–8:00 p.m. Pacific, before class. Location near UW2 221 to be determined. |
-| **One-on-one meetings** | To be determined |
-| **Teaching assistant / grader** | To be determined |
-| **Lecture recordings** | To be determined |
 
 ## Why learn software engineering?
 
@@ -35,7 +32,6 @@ You’ll put the pieces together with your classmates in a final team project.
 ## What is software engineering?
 
 ### UW Bothell’s perspective
-
 
 CSS 360 surveys the processes, tools, and techniques used in software development and quality assurance. Topics include lifecycle and process models, requirements analysis and specification, quality assurance, verification and validation, testing, and project planning and management. See the [official UW Bothell course catalog](https://www.washington.edu/students/crscatb/css.html).
 
@@ -76,7 +72,7 @@ Complete **one** of the following: **CSS 133, CSS 143, CSE 143, CSS 162, or CSS 
 
 ## Coursework distribution
 
-The following coursework distribution is **provisional**.
+The following coursework weights are **provisional**.
 
 | Coursework | Grading percentage |
 |---|---:|
@@ -85,10 +81,10 @@ The following coursework distribution is **provisional**.
 | Final exam | 25% |
 | Final team project | 15% |
 | Class participation and small assignments | 5% |
-| **Remaining to allocate, including homework** | **20%** |
+| Homework and remaining coursework | 20% (allocation to be determined) |
 | **Total** | **100%** |
 
-Grading weights, assignment policies, and how homework is assessed are not final.
+The final allocation of the remaining 20% and assignment policies will be announced.
 
 ## Exams and grading rubric
 
@@ -101,11 +97,11 @@ The provisional percentage-to-grade conversion is shown below. For example, 95% 
 
 ![Provisional percentage-to-grade conversion table](https://github.com/user-attachments/assets/01a666dc-b2aa-4c5e-ba1b-f432ebce6668)
 
-**Expected grade distribution:** To be determined. UW Bothell uses numerical grades from 4.0 to 0.7, plus 0.0; its [undergraduate grading scale](https://www.uwb.edu/catalog/grades) describes the corresponding letter-grade ranges. The percentage-to-grade table above is our provisional course scale, not an expected distribution of student results.
+UW Bothell uses numerical grades from 4.0 to 0.7, plus 0.0. See the [undergraduate grading scale](https://www.uwb.edu/catalog/grades) for the corresponding letter grades.
 
 **Possible exam adjustment:** If an exam is more difficult than intended, the instructor may adjust exam scores or grading thresholds after reviewing the results. Any adjustment and its method will be communicated to the class; an adjustment is not guaranteed.
 
-Additional exam rules and the final grading rubric are to be determined.
+Additional exam rules and the final grading rubric will be announced.
 
 ## Textbooks and readings
 
@@ -150,25 +146,11 @@ Classes combine discussion and hands-on practice. Guest lectures are planned and
 
 Students will need access to a computer and an internet connection. We’ll use **Python, Java, Git, GitHub, and AWS**. We’ll introduce development environment setup in Week 2.
 
-Specific software, account, and AWS cost requirements are to be determined.
-
-## Responsible use of AI tools
-
-Policy for homework, final team projects, quizzes, and exams: **to be determined**.
-
-## What to bring to lecture
-
-Laptop and other materials: **to be determined**.
-
-## Attendance
-
-Attendance and participation policies: **to be determined**.
+Specific software, account, and AWS cost requirements will be announced.
 
 ## Homework
 
-Homework will provide practice with the engineering topics covered in class. Ideas include code review, security, performance, UI/UX, and monitoring.
-
-Submission, collaboration, and late-work policies: **to be determined**.
+Homework will provide practice with engineering topics such as code review, security, performance, UI/UX, and monitoring. Submission and late-work policies will be announced.
 
 ## Final team project
 
@@ -176,13 +158,9 @@ Submission, collaboration, and late-work policies: **to be determined**.
 
 The final team project is provisionally **15%** of the course grade. It begins on **February 18** and runs through presentations on **March 11**. Teams will bring together user discovery, design, implementation, testing, and delivery.
 
-Project requirements, milestones, and individual and team evaluation are to be determined.
+Project requirements, milestones, and grading criteria will be announced.
 
-## Academic integrity and conduct
+## Course policies and student support
 
-Expectations for individual work, team collaboration, attribution, and conduct: **to be determined**.
-
-## Accommodations, safety, and student support
-
-Current UW Bothell guidance and resources for accommodations, safety, diversity, and student support will be added and verified before the syllabus is finalized.
+Policies for attendance, collaboration, academic integrity, and the use of AI will be announced. For accommodations, safety, and student support, see [UW Bothell School of STEM undergraduate policies and resources](https://www.uwb.edu/stem/undergraduate/resources/policies-and-procedures).
 
