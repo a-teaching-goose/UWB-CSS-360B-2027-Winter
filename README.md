@@ -14,7 +14,7 @@
 
 ## Quick reference
 
-- **Exams:** [Midterm and final dates](#exams-and-grading-rubric)
+- **Exams:** [Midterm: February 4; final: March 18](#exams-and-grading-rubric) (final time subject to confirmation)
 - [Coursework and grading](#coursework-distribution)
 - [Weekly schedule](#tentative-schedule)
 - [Prerequisites](#prerequisites)
@@ -30,7 +30,7 @@ CSS 360 surveys the processes, tools, and techniques used in software developmen
 
 > “Software engineering is the set of policies, practices, and tools that are necessary to make that code useful for as long as it needs to be used and allowing collaboration across a team.”
 
-In *Software Engineering at Google*, this means using the tools and processes needed to build and maintain code over its useful life. It also means working with others as the software changes. [Read the book online](https://abseil.io/resources/swe-book/html/toc.html).
+[Read *Software Engineering at Google* online](https://abseil.io/resources/swe-book/html/toc.html).
 
 ### Our perspective
 
@@ -87,7 +87,7 @@ The provisional percentage-to-grade conversion is shown below. For example, 95% 
 
 UW Bothell uses numerical grades from 4.0 to 0.7, plus 0.0. See the [undergraduate grading scale](https://www.uwb.edu/catalog/grades) for the corresponding letter grades.
 
-**Possible exam adjustment:** If an exam is more difficult than intended, the instructor may adjust exam scores or grading thresholds after reviewing the results. Any adjustment and its method will be communicated to the class; an adjustment is not guaranteed.
+**Possible exam adjustment:** If an exam is more difficult than intended, the instructor may adjust scores or grading thresholds after reviewing the results. Any adjustment and its method will be communicated; an adjustment is not guaranteed.
 
 Additional exam rules and the final grading rubric will be announced.
 
@@ -105,7 +105,7 @@ The following coursework weights are **provisional**.
 | Homework and remaining coursework | 20% (allocation to be determined) |
 | **Total** | **100%** |
 
-The final allocation of the remaining 20% and assignment policies will be announced.
+Assignment policies will be announced.
 
 ### Homework
 
@@ -121,7 +121,7 @@ Project requirements, milestones, and grading criteria will be announced.
 
 ### Lectures
 
-Classes combine discussion and hands-on practice. Guest lectures are planned and remain tentative.
+Classes combine discussion and hands-on practice.
 
 ### Tentative schedule
 
@@ -151,8 +151,6 @@ All books are **optional**. These references support the course:
 - Jon Yablonski, *Laws of UX*, for usability and design principles. [Free companion website](https://lawsofux.com/).
 
 **Additional optional resource:** [Learn Go with Tests](https://quii.gitbook.io/learn-go-with-tests/) teaches testing and TDD using Go. Its principles can also be applied in Python and Java.
-
-Other course readings will be announced.
 
 ## Computer and development tools
 
