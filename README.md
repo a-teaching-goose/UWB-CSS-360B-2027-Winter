@@ -20,6 +20,22 @@
 - [Prerequisites](#prerequisites)
 - [Instructor and contact information](#course-information)
 
+## What is software engineering?
+
+### UW Bothell’s perspective
+
+CSS 360 surveys the processes, tools, and techniques used in software development and quality assurance. Topics include lifecycle and process models, requirements analysis and specification, quality assurance, verification and validation, testing, and project planning and management. See the [official UW Bothell course catalog](https://www.washington.edu/students/crscatb/css.html).
+
+### Google’s perspective
+
+> “Software engineering is the set of policies, practices, and tools that are necessary to make that code useful for as long as it needs to be used and allowing collaboration across a team.”
+
+In *Software Engineering at Google*, this means using the tools and processes needed to build and maintain code over its useful life. It also means working with others as the software changes. [Read the book online](https://abseil.io/resources/swe-book/html/toc.html).
+
+### Our perspective
+
+Software engineering is the practice of using processes, tools, and teamwork to solve real user problems and build software people can use, depend on, and improve over time.
+
 ## Why learn software engineering?
 
 AI can help turn an idea into a polished demo in hours. But what happens when real people start using it?
@@ -120,22 +136,6 @@ Classes combine discussion and hands-on practice. Guest lectures are planned and
 | 9 | Mar 2, 4 | Final-project work (cont.) |
 | 10 | Mar 9, 11 | Course review and final-project presentations |
 | Finals week | Mar 18 | Comprehensive final exam |
-
-## What is software engineering?
-
-### UW Bothell’s perspective
-
-CSS 360 surveys the processes, tools, and techniques used in software development and quality assurance. Topics include lifecycle and process models, requirements analysis and specification, quality assurance, verification and validation, testing, and project planning and management. See the [official UW Bothell course catalog](https://www.washington.edu/students/crscatb/css.html).
-
-### Google’s perspective
-
-> “Software engineering is the set of policies, practices, and tools that are necessary to make that code useful for as long as it needs to be used and allowing collaboration across a team.”
-
-In *Software Engineering at Google*, this means using the tools and processes needed to build and maintain code over its useful life. It also means working with others as the software changes. [Read the book online](https://abseil.io/resources/swe-book/html/toc.html).
-
-### Our perspective
-
-Software engineering is the practice of using processes, tools, and teamwork to solve real user problems and build software people can use, depend on, and improve over time.
 
 ## Textbooks and readings
 
