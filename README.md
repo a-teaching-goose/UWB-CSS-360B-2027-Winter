@@ -153,8 +153,7 @@ All books are **optional**. These references support the course:
 - Geoffrey A. Moore, *Crossing the Chasm*, for understanding how new products reach customers.
 - Don Norman, *The Design of Everyday Things*, for human-centered design.
 - Jon Yablonski, *Laws of UX*, for usability and design principles. [Free companion website](https://lawsofux.com/).
-
-**Additional optional resource:** [Learn Go with Tests](https://quii.gitbook.io/learn-go-with-tests/) teaches testing and TDD using Go. Its principles can also be applied in Python and Java.
+- [Learn Go with Tests](https://quii.gitbook.io/learn-go-with-tests/), for testing and TDD using Go; its principles also apply to Python and Java.
 
 ## Computer and development tools
 
