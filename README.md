@@ -166,6 +166,8 @@ Class attendance is not mandatory, but it is strongly recommended. You are respo
 
 ## Responsible use of AI tools
 
+**Nobody likes AI slop.**
+
 AI tools can help you explore ideas, clarify concepts, practice, and debug. The goal is to learn how to use these tools effectively while applying your own judgment.
 
 - Understand, review, and verify anything you submit. Do not blindly copy AI-generated work.
