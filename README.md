@@ -21,13 +21,13 @@
 > “In a world where code generation has become cheap, what has become hard is verification.”  
 > **Satya Nadella**, Microsoft CEO, on [“Software engineering after code becomes cheap”](https://www.youtube.com/watch?v=0NE89Nzfk20&t=770s), *The Pragmatic Engineer* podcast.
 
-You can use AI to vibe code a polished demo in hours. But what happens when real people start using it?
+AI can help turn an idea into a polished demo in hours. But what happens when real people start using it?
 
-Software engineering gives you the skills to turn that demo into a product: find a real problem, work with a team, test your solution, and keep it secure and running as it grows. You'll learn how to build something people can use and depend on.
+Software engineering provides the skills to turn that demo into a product: finding a real problem, working with a team, testing the solution, and keeping it secure and running as it grows. The goal is to build something people can use and depend on.
 
-In this course, you’ll learn the processes, tools, and teamwork behind building software: understanding users, defining requirements, planning work, writing and testing code, reviewing changes, and delivering and operating a product. These practices help you build the right solution and keep it useful as needs change.
+The course covers the processes, tools, and teamwork behind building software: understanding users, defining requirements, planning work, writing and testing code, reviewing changes, and delivering and operating a product. These practices help teams build the right solution and keep it useful as needs change.
 
-You’ll put the pieces together with your classmates in a final team project.
+A final team project brings these practices together.
 
 ## What is software engineering?
 
@@ -47,9 +47,9 @@ Software engineering is the practice of using processes, tools, and teamwork to 
 
 ## Course objectives
 
-By the end of the course, you should be able to:
+By the end of the course, students should be able to:
 
-- Interview users, identify their needs, and turn what you learn into requirements.
+- Interview users, identify their needs, and turn findings into requirements.
 - Plan work, select an appropriate development approach, and identify MVP features for a new idea.
 - Use Git and GitHub to collaborate through branches, pull requests, and code reviews.
 - Design and automate tests, evaluate test quality, and explain verification and validation.
@@ -105,7 +105,7 @@ Additional exam rules and the final grading rubric will be announced.
 
 ## Textbooks and readings
 
-All books are **optional**. We’ll draw on these references throughout the course:
+All books are **optional**. These references support the course:
 
 - Rob Fitzpatrick, *The Mom Test*, for user discovery and interviews.
 - Titus Winters, Tom Manshreck, and Hyrum Wright, *Software Engineering at Google*, for software engineering practices. [Free online edition](https://abseil.io/resources/swe-book/html/toc.html).
@@ -144,7 +144,7 @@ Classes combine discussion and hands-on practice. Guest lectures are planned and
 
 ## Computer and development tools
 
-Students will need access to a computer and an internet connection. We’ll use **Python, Java, Git, GitHub, and AWS**. We’ll introduce development environment setup in Week 2.
+A computer and internet connection are needed. The course uses **Python, Java, Git, GitHub, and AWS**. Development environment setup will be introduced in Week 2.
 
 Specific software, account, and AWS cost requirements will be announced.
 
@@ -168,7 +168,7 @@ Class attendance is not mandatory, but it is strongly recommended. You are respo
 
 **None of us likes AI slop.**
 
-AI tools can help us explore ideas, clarify concepts, practice, and debug. Our goal is to use these tools effectively while applying our own judgment and taking responsibility for our work.
+AI tools can help with exploring ideas, clarifying concepts, practicing, and debugging. Effective use requires judgment and responsibility for the resulting work.
 
 - Review, understand, and verify what you submit. You are responsible for your work, including anything produced with AI.
 - Be transparent about AI assistance. Include a brief note describing how you used it.
@@ -203,7 +203,7 @@ For weather-related campus closures, check the [UW Bothell website](https://www.
 
 ## Student support
 
-We welcome students of all backgrounds and experiences. Veteran students are welcome to contact the instructor about support in their transition to higher education.
+Students of all backgrounds and experiences are welcome. Veteran students are welcome to contact the instructor about support in their transition to higher education.
 
 For academic support, counseling, accessibility, safety, and additional resources, see [UW Bothell School of STEM undergraduate policies and resources](https://www.uwb.edu/stem/undergraduate/resources/policies-and-procedures).
 
