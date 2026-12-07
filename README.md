@@ -74,6 +74,22 @@ Learning the skills is only part of the course. Through the final project and ot
 
 ## Coursework
 
+### Coursework distribution
+
+The following coursework weights are **provisional**.
+
+| Coursework | Grading percentage |
+|---|---:|
+| Quizzes | 15% |
+| Midterm exam | 20% |
+| Final exam | 25% |
+| Final team project | 15% |
+| Class participation and small assignments | 5% |
+| Homework and remaining coursework | 20% (allocation to be determined) |
+| **Total** | **100%** |
+
+Assignment policies will be announced.
+
 ### Lectures
 
 Classes combine discussion and hands-on practice.
@@ -126,22 +142,6 @@ UW Bothell uses numerical grades from 4.0 to 0.7, plus 0.0. See the [undergradua
 **Possible exam adjustment:** If an exam is more difficult than intended, the instructor may adjust scores or grading thresholds after reviewing the results. Any adjustment and its method will be communicated; an adjustment is not guaranteed.
 
 Additional exam rules and the final grading rubric will be announced.
-
-### Coursework distribution
-
-The following coursework weights are **provisional**.
-
-| Coursework | Grading percentage |
-|---|---:|
-| Quizzes | 15% |
-| Midterm exam | 20% |
-| Final exam | 25% |
-| Final team project | 15% |
-| Class participation and small assignments | 5% |
-| Homework and remaining coursework | 20% (allocation to be determined) |
-| **Total** | **100%** |
-
-Assignment policies will be announced.
 
 ## Textbooks and readings
 
