@@ -49,6 +49,19 @@ Software engineering provides the skills to turn that demo into a product: findi
 
 The course covers the processes, tools, and teamwork behind building software: understanding users, defining requirements, planning work, writing and testing code, reviewing changes, and delivering and operating a product. These practices help teams build the right solution and keep it useful as needs change.
 
+## Course objectives
+
+By the end of the course, students should be able to:
+
+- Interview users, identify their needs, and turn findings into requirements.
+- Plan work, select an appropriate development approach, and identify MVP features for a new idea.
+- Use Git and GitHub to collaborate through branches, pull requests, and code reviews.
+- Design and automate tests, evaluate test quality, and explain verification and validation.
+- Apply practices for readable, maintainable, and robust code.
+- Create mockups and prototypes and apply usability and visual design principles.
+- Consider security, performance, deployment, monitoring, and incident response.
+- Collaborate, handle disagreements, and present ideas to an audience.
+
 ## Prerequisites
 
 Complete **one** of the following: **CSS 133, CSS 143, CSE 143, CSS 162, or CSS 173**. The [UW Bothell course catalog](https://www.washington.edu/students/crscatb/css.html) lists these alternatives.
@@ -59,35 +72,9 @@ Unlike a typical programming class, we’ll start by touching the hot stove, jus
 
 Learning the skills is only part of the course. Through the final project and other projects, you’ll apply what you learn to real work, make decisions, and learn from the results. Our hope is that when these same problems show their dark side in your future work, you’ll have a moment of déjà vu and think, **“I got this. I’ve seen it.”**
 
-## Homework
+## Coursework
 
-Homework will provide practice with engineering topics such as code review, security, performance, UI/UX, and monitoring. Homework will use GitHub and Canvas, with submission instructions introduced in class. Late work is subject to a point penalty; the details will be announced.
-
-## Final team project
-
-> **Think it. Build it. Ship it.**
-
-The final team project is provisionally **15%** of the course grade. It begins on **February 18** and runs through presentations on **March 11**. Teams will bring together user discovery, design, implementation, testing, and delivery.
-
-Project requirements, milestones, and grading criteria will be announced.
-
-## Coursework distribution
-
-The following coursework weights are **provisional**.
-
-| Coursework | Grading percentage |
-|---|---:|
-| Quizzes | 15% |
-| Midterm exam | 20% |
-| Final exam | 25% |
-| Final team project | 15% |
-| Class participation and small assignments | 5% |
-| Homework and remaining coursework | 20% (allocation to be determined) |
-| **Total** | **100%** |
-
-The final allocation of the remaining 20% and assignment policies will be announced.
-
-## Exams and grading rubric
+### Exams and grading rubric
 
 Both exams are **in person and closed book**.
 
@@ -104,24 +91,39 @@ UW Bothell uses numerical grades from 4.0 to 0.7, plus 0.0. See the [undergradua
 
 Additional exam rules and the final grading rubric will be announced.
 
-## Course objectives
+### Coursework distribution
 
-By the end of the course, students should be able to:
+The following coursework weights are **provisional**.
 
-- Interview users, identify their needs, and turn findings into requirements.
-- Plan work, select an appropriate development approach, and identify MVP features for a new idea.
-- Use Git and GitHub to collaborate through branches, pull requests, and code reviews.
-- Design and automate tests, evaluate test quality, and explain verification and validation.
-- Apply practices for readable, maintainable, and robust code.
-- Create mockups and prototypes and apply usability and visual design principles.
-- Consider security, performance, deployment, monitoring, and incident response.
-- Collaborate, handle disagreements, and present ideas to an audience.
+| Coursework | Grading percentage |
+|---|---:|
+| Quizzes | 15% |
+| Midterm exam | 20% |
+| Final exam | 25% |
+| Final team project | 15% |
+| Class participation and small assignments | 5% |
+| Homework and remaining coursework | 20% (allocation to be determined) |
+| **Total** | **100%** |
 
-## Lectures
+The final allocation of the remaining 20% and assignment policies will be announced.
+
+### Homework
+
+Homework will provide practice with engineering topics such as code review, security, performance, UI/UX, and monitoring. Homework will use GitHub and Canvas, with submission instructions introduced in class. Late work is subject to a point penalty; the details will be announced.
+
+### Final team project
+
+> **Think it. Build it. Ship it.**
+
+The final team project is provisionally **15%** of the course grade. It begins on **February 18** and runs through presentations on **March 11**. Teams will bring together user discovery, design, implementation, testing, and delivery.
+
+Project requirements, milestones, and grading criteria will be announced.
+
+### Lectures
 
 Classes combine discussion and hands-on practice. Guest lectures are planned and remain tentative.
 
-## Tentative schedule
+### Tentative schedule
 
 | Week | Dates | Topics |
 |---|---|---|
