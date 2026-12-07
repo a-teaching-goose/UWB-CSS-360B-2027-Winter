@@ -150,7 +150,7 @@ Specific software, account, and AWS cost requirements will be announced.
 
 ## Homework
 
-Homework will provide practice with engineering topics such as code review, security, performance, UI/UX, and monitoring. Submission and late-work policies will be announced.
+Homework will provide practice with engineering topics such as code review, security, performance, UI/UX, and monitoring. Homework will use GitHub and Canvas, with submission instructions introduced in class. Late work is subject to a point penalty; the details will be announced.
 
 ## Final team project
 
@@ -160,7 +160,48 @@ The final team project is provisionally **15%** of the course grade. It begins o
 
 Project requirements, milestones, and grading criteria will be announced.
 
-## Course policies and student support
+## Attendance
 
-Policies for attendance, collaboration, academic integrity, and the use of AI will be announced. For accommodations, safety, and student support, see [UW Bothell School of STEM undergraduate policies and resources](https://www.uwb.edu/stem/undergraduate/resources/policies-and-procedures).
+Class attendance is not mandatory, but it is strongly recommended. You are responsible for learning the material covered in class, including material not found in the readings. In-class activities and quizzes may be part of the coursework.
+
+## Responsible use of AI tools
+
+AI tools can help you explore ideas, clarify concepts, practice, and debug. The goal is to learn how to use these tools effectively while applying your own judgment.
+
+- Understand, review, and verify anything you submit. Do not blindly copy AI-generated work.
+- Be transparent about AI assistance. Include a brief note describing how you used it.
+- You may use AI to help with homework unless an assignment says otherwise.
+- Do not use AI on quizzes, exams, or other assessments that prohibit it.
+- If you are unsure how to use a tool or interpret its output, ask for help in class or during office hours.
+
+Assignment-specific instructions, including those for the final team project, will be provided.
+
+## Academic integrity and collaboration
+
+- For individual assignments, you may discuss the problem and help each other debug, but write your own work. Ask the instructor if you are unsure what collaboration is allowed.
+- For team assignments and the final team project, collaborate with your teammates as directed and accurately represent your own contributions.
+- Do not collaborate on quizzes or exams.
+- Credit the work and ideas of others. Academic misconduct may be reported through the university process. See [UW Bothell academic integrity guidance](https://www.uwb.edu/stem/undergraduate/resources/policies-and-procedures).
+
+## Classroom conduct
+
+Questions and participation are encouraged. Be respectful of classmates and their differing backgrounds and perspectives. Use devices for class activities and avoid distracting others; silence your phone and step outside if you need to take a call. If you arrive late or leave early, please do so quietly.
+
+## Disability accommodations
+
+If you have established accommodations, activate them through MyDRS and contact the instructor so we can discuss how they apply in this class. If you need accommodations, contact [Disability Resources for Students](https://www.uwb.edu/student-affairs/drs) at [uwbdrs@uw.edu](mailto:uwbdrs@uw.edu) or 425-352-5426.
+
+## Religious accommodations
+
+UW provides reasonable accommodation for absences or significant hardship due to faith, conscience, or organized religious activities. See the [UW religious accommodations policy](https://registrar.washington.edu/staff-faculty/religious-accommodations-policy/) and submit the request during the first two weeks of the course, as described in the policy.
+
+## Weather and emergency preparedness
+
+For weather-related campus closures, check the [UW Bothell website](https://www.uwb.edu/) or call the campus information hotline at 425-352-3333. Class activities will be rescheduled as needed. Review the university’s [emergency preparedness resources](https://www.uwb.edu/safety/are-you-ready).
+
+## Student support
+
+Students of all backgrounds and experiences are welcome in this course. Veteran students are welcome to contact the instructor about support in their transition to higher education.
+
+For academic support, counseling, accessibility, safety, and additional resources, see [UW Bothell School of STEM undergraduate policies and resources](https://www.uwb.edu/stem/undergraduate/resources/policies-and-procedures).
 
