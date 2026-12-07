@@ -76,7 +76,7 @@ Complete **one** of the following: **CSS 133, CSS 143, CSE 143, CSS 162, or CSS 
 
 ## Coursework distribution
 
-The following distribution is **provisional**, based on a previous CSS 360 course taught by Hazeline Asuncion.
+The following coursework distribution is **provisional**.
 
 | Coursework | Grading percentage |
 |---|---:|
@@ -97,9 +97,9 @@ Both exams are **in person and closed book**.
 - **Midterm:** Thursday, February 4. One hour, covering material taught through the midterm.
 - **Final exam:** Thursday, March 18. Two hours, covering the entire quarter. The expected time is 8:00–10:00 p.m. Pacific, subject to confirmation.
 
-The provisional percentage-to-grade conversion uses the same rubric as the [CSS 143 syllabus](https://github.com/a-teaching-goose/CSS143B-2025-Summer#grading-rubric). For example, 95% corresponds to 4.0 and 75% corresponds to 2.0.
+The provisional percentage-to-grade conversion is shown below. For example, 95% corresponds to 4.0 and 75% corresponds to 2.0.
 
-![Provisional percentage-to-grade conversion table from the CSS 143 syllabus](https://github.com/user-attachments/assets/01a666dc-b2aa-4c5e-ba1b-f432ebce6668)
+![Provisional percentage-to-grade conversion table](https://github.com/user-attachments/assets/01a666dc-b2aa-4c5e-ba1b-f432ebce6668)
 
 **Expected grade distribution:** To be determined. UW Bothell uses numerical grades from 4.0 to 0.7, plus 0.0; its [undergraduate grading scale](https://www.uwb.edu/catalog/grades) describes the corresponding letter-grade ranges. The percentage-to-grade table above is our provisional course scale, not an expected distribution of student results.
 
