@@ -12,6 +12,14 @@
 | **Email** | pengdu@uw.edu |
 | **Office hours** | Tuesdays and Thursdays, 7:15–8:00 p.m. Pacific, before class. Location near UW2 221 to be determined. |
 
+## Quick reference
+
+- **Exams:** [Midterm and final dates](#exams-and-grading-rubric)
+- [Coursework and grading](#coursework-distribution)
+- [Weekly schedule](#tentative-schedule)
+- [Prerequisites](#prerequisites)
+- [Instructor and contact information](#course-information)
+
 ## Why learn software engineering?
 
 AI can help turn an idea into a polished demo in hours. But what happens when real people start using it?
@@ -25,46 +33,27 @@ Software engineering provides the skills to turn that demo into a product: findi
 
 The course covers the processes, tools, and teamwork behind building software: understanding users, defining requirements, planning work, writing and testing code, reviewing changes, and delivering and operating a product. These practices help teams build the right solution and keep it useful as needs change.
 
-## What is software engineering?
-
-### UW Bothell’s perspective
-
-CSS 360 surveys the processes, tools, and techniques used in software development and quality assurance. Topics include lifecycle and process models, requirements analysis and specification, quality assurance, verification and validation, testing, and project planning and management. See the [official UW Bothell course catalog](https://www.washington.edu/students/crscatb/css.html).
-
-### Google’s perspective
-
-> “Software engineering is the set of policies, practices, and tools that are necessary to make that code useful for as long as it needs to be used and allowing collaboration across a team.”
-
-In *Software Engineering at Google*, this means using the tools and processes needed to build and maintain code over its useful life. It also means working with others as the software changes. [Read the book online](https://abseil.io/resources/swe-book/html/toc.html).
-
-### Our perspective
-
-Software engineering is the practice of using processes, tools, and teamwork to solve real user problems and build software people can use, depend on, and improve over time.
-
-## Course objectives
-
-By the end of the course, students should be able to:
-
-- Interview users, identify their needs, and turn findings into requirements.
-- Plan work, select an appropriate development approach, and identify MVP features for a new idea.
-- Use Git and GitHub to collaborate through branches, pull requests, and code reviews.
-- Design and automate tests, evaluate test quality, and explain verification and validation.
-- Apply practices for readable, maintainable, and robust code.
-- Create mockups and prototypes and apply usability and visual design principles.
-- Consider security, performance, deployment, monitoring, and incident response.
-- Collaborate, handle disagreements, and present ideas to an audience.
-
 ## Prerequisites
 
 Complete **one** of the following: **CSS 133, CSS 143, CSE 143, CSS 162, or CSS 173**. The [UW Bothell course catalog](https://www.washington.edu/students/crscatb/css.html) lists these alternatives.
 
-## How the course works
+## How This Course Is Structured
 
-**Experience:** Start with the 1-Day Startup, a fast tour of what it takes to turn an idea into a product.
+Unlike a typical programming class, we’ll start by touching the hot stove, just a little. Many lessons in software engineering come from practice, often the hard way. Until we’ve felt the heat, it can be hard to care about why a particular practice matters. We’ll begin with an activity called the **“One-Day Startup Tour,”** which gives you a quick, concrete experience of the challenges involved in building software. Then we’ll bring in the skills, methods, and tools that help teams address those challenges.
 
-**Learn and practice:** Study the tools and decisions involved in building software, from user discovery through delivery and operations.
+Learning the skills is only part of the course. Through the final project and other projects, you’ll apply what you learn to real work, make decisions, and learn from the results. Our hope is that when these same problems show their dark side in your future work, you’ll have a moment of déjà vu and think, **“I got this. I’ve seen it.”**
 
-**Apply:** Bring these practices together in a final team project.
+## Homework
+
+Homework will provide practice with engineering topics such as code review, security, performance, UI/UX, and monitoring. Homework will use GitHub and Canvas, with submission instructions introduced in class. Late work is subject to a point penalty; the details will be announced.
+
+## Final team project
+
+> **Think it. Build it. Ship it.**
+
+The final team project is provisionally **15%** of the course grade. It begins on **February 18** and runs through presentations on **March 11**. Teams will bring together user discovery, design, implementation, testing, and delivery.
+
+Project requirements, milestones, and grading criteria will be announced.
 
 ## Coursework distribution
 
@@ -99,24 +88,18 @@ UW Bothell uses numerical grades from 4.0 to 0.7, plus 0.0. See the [undergradua
 
 Additional exam rules and the final grading rubric will be announced.
 
-## Textbooks and readings
+## Course objectives
 
-All books are **optional**. These references support the course:
+By the end of the course, students should be able to:
 
-- Rob Fitzpatrick, *The Mom Test*, for user discovery and interviews.
-- Titus Winters, Tom Manshreck, and Hyrum Wright, *Software Engineering at Google*, for software engineering practices. [Free online edition](https://abseil.io/resources/swe-book/html/toc.html).
-- Robert C. Martin, *Clean Code*, for readable and maintainable code. [Free publisher sample](https://ptgmedia.pearsoncmg.com/images/9780132350884/samplepages/9780132350884.pdf) (not the full book).
-- Geoffrey A. Moore, *Crossing the Chasm*, for understanding how new products reach customers.
-- Don Norman, *The Design of Everyday Things*, for human-centered design.
-- Jon Yablonski, *Laws of UX*, for usability and design principles. [Free companion website](https://lawsofux.com/).
-
-**Additional optional resource:** [Learn Go with Tests](https://quii.gitbook.io/learn-go-with-tests/) teaches testing and TDD using Go. Its principles can also be applied in Python and Java.
-
-Other course readings will be announced.
-
-## Class communication
-
-<img width="50%" alt="Class communication guidance" src="https://github.com/user-attachments/assets/4f468e74-807d-4fbb-b2fe-1efaf254e706" />
+- Interview users, identify their needs, and turn findings into requirements.
+- Plan work, select an appropriate development approach, and identify MVP features for a new idea.
+- Use Git and GitHub to collaborate through branches, pull requests, and code reviews.
+- Design and automate tests, evaluate test quality, and explain verification and validation.
+- Apply practices for readable, maintainable, and robust code.
+- Create mockups and prototypes and apply usability and visual design principles.
+- Consider security, performance, deployment, monitoring, and incident response.
+- Collaborate, handle disagreements, and present ideas to an audience.
 
 ## Lectures
 
@@ -138,23 +121,46 @@ Classes combine discussion and hands-on practice. Guest lectures are planned and
 | 10 | Mar 9, 11 | Course review and final-project presentations |
 | Finals week | Mar 18 | Comprehensive final exam |
 
+## What is software engineering?
+
+### UW Bothell’s perspective
+
+CSS 360 surveys the processes, tools, and techniques used in software development and quality assurance. Topics include lifecycle and process models, requirements analysis and specification, quality assurance, verification and validation, testing, and project planning and management. See the [official UW Bothell course catalog](https://www.washington.edu/students/crscatb/css.html).
+
+### Google’s perspective
+
+> “Software engineering is the set of policies, practices, and tools that are necessary to make that code useful for as long as it needs to be used and allowing collaboration across a team.”
+
+In *Software Engineering at Google*, this means using the tools and processes needed to build and maintain code over its useful life. It also means working with others as the software changes. [Read the book online](https://abseil.io/resources/swe-book/html/toc.html).
+
+### Our perspective
+
+Software engineering is the practice of using processes, tools, and teamwork to solve real user problems and build software people can use, depend on, and improve over time.
+
+## Textbooks and readings
+
+All books are **optional**. These references support the course:
+
+- Rob Fitzpatrick, *The Mom Test*, for user discovery and interviews.
+- Titus Winters, Tom Manshreck, and Hyrum Wright, *Software Engineering at Google*, for software engineering practices. [Free online edition](https://abseil.io/resources/swe-book/html/toc.html).
+- Robert C. Martin, *Clean Code*, for readable and maintainable code. [Free publisher sample](https://ptgmedia.pearsoncmg.com/images/9780132350884/samplepages/9780132350884.pdf) (not the full book).
+- Geoffrey A. Moore, *Crossing the Chasm*, for understanding how new products reach customers.
+- Don Norman, *The Design of Everyday Things*, for human-centered design.
+- Jon Yablonski, *Laws of UX*, for usability and design principles. [Free companion website](https://lawsofux.com/).
+
+**Additional optional resource:** [Learn Go with Tests](https://quii.gitbook.io/learn-go-with-tests/) teaches testing and TDD using Go. Its principles can also be applied in Python and Java.
+
+Other course readings will be announced.
+
 ## Computer and development tools
 
 A computer and internet connection are needed. The course uses **Python, Java, Git, GitHub, and AWS**. Development environment setup will be introduced in Week 2.
 
 Specific software, account, and AWS cost requirements will be announced.
 
-## Homework
+## Class communication
 
-Homework will provide practice with engineering topics such as code review, security, performance, UI/UX, and monitoring. Homework will use GitHub and Canvas, with submission instructions introduced in class. Late work is subject to a point penalty; the details will be announced.
-
-## Final team project
-
-> **Think it. Build it. Ship it.**
-
-The final team project is provisionally **15%** of the course grade. It begins on **February 18** and runs through presentations on **March 11**. Teams will bring together user discovery, design, implementation, testing, and delivery.
-
-Project requirements, milestones, and grading criteria will be announced.
+<img width="50%" alt="Class communication guidance" src="https://github.com/user-attachments/assets/4f468e74-807d-4fbb-b2fe-1efaf254e706" />
 
 ## Attendance
 
