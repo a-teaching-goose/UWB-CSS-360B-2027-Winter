@@ -170,8 +170,8 @@ Class attendance is not mandatory, but it is strongly recommended. You are respo
 
 AI tools can help us explore ideas, clarify concepts, practice, and debug. Our goal is to use these tools effectively while applying our own judgment and taking responsibility for our work.
 
-- We review, understand, and verify what we submit. Each of us is responsible for our own work, including anything produced with AI.
-- We are transparent about AI assistance. Include a brief note describing how you used it.
+- Review, understand, and verify what you submit. You are responsible for your work, including anything produced with AI.
+- Be transparent about AI assistance. Include a brief note describing how you used it.
 - You may use AI to help with homework unless an assignment says otherwise.
 - Do not use AI on quizzes, exams, or other assessments that prohibit it.
 - If you are unsure how to use a tool or interpret its output, ask for help in class or during office hours.
@@ -187,7 +187,7 @@ Assignment-specific instructions, including those for the final team project, wi
 
 ## Classroom conduct
 
-We welcome questions, participation, and different perspectives. We share responsibility for a respectful learning environment: use devices for class activities, avoid distracting others, and silence phones. If you need to take a call, arrive late, or leave early, please do so quietly.
+Questions, participation, and different perspectives are welcome. Please respect your classmates, use devices for class activities, avoid distracting others, and silence your phone. If you need to take a call, arrive late, or leave early, please do so quietly.
 
 ## Disability accommodations
 
