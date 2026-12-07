@@ -74,6 +74,42 @@ Learning the skills is only part of the course. Through the final project and ot
 
 ## Coursework
 
+### Lectures
+
+Classes combine discussion and hands-on practice.
+
+### Tentative schedule
+
+| Week | Dates | Topics |
+|---|---|---|
+| 1 | Jan 5, 7 | Course overview, One-Day Startup Tour, and process modeling |
+| 2 | Jan 12, 14 | Programming setup, Git, GitHub, pull requests, and code review |
+| 3 | Jan 19, 21 | User discovery, requirements, project management, and lifecycle models |
+| 4 | Jan 26, 28 | Project management guest lecture, testing, and advanced testing |
+| 5 | Feb 2, 4 | Advanced testing (cont.), code quality, and midterm |
+| 6 | Feb 9, 11 | UI/UX, designer guest lecture, and improv |
+| 7 | Feb 16, 18 | Communication, presentation, guest lecture, and final-project kickoff |
+| 8 | Feb 23, 25 | Security, performance, delivery, operations, and observability |
+| 9 | Mar 2, 4 | Final-project work (cont.) |
+| 10 | Mar 9, 11 | Course review and final-project presentations |
+| Finals week | Mar 18 | Comprehensive final exam |
+
+### Homework
+
+Homework will provide practice with engineering topics such as code review, security, performance, UI/UX, and monitoring. Homework will use GitHub and Canvas, with submission instructions introduced in class. Late work is subject to a point penalty; the details will be announced.
+
+### Quizzes
+
+Quizzes account for a provisional **15%** of the course grade.
+
+### Final team project
+
+> **Think it. Build it. Ship it.**
+
+The final team project is provisionally **15%** of the course grade. It begins on **February 18** and runs through presentations on **March 11**. Teams will bring together user discovery, design, implementation, testing, and delivery.
+
+Project requirements, milestones, and grading criteria will be announced.
+
 ### Exams and grading rubric
 
 Both exams are **in person and closed book**.
@@ -106,38 +142,6 @@ The following coursework weights are **provisional**.
 | **Total** | **100%** |
 
 Assignment policies will be announced.
-
-### Homework
-
-Homework will provide practice with engineering topics such as code review, security, performance, UI/UX, and monitoring. Homework will use GitHub and Canvas, with submission instructions introduced in class. Late work is subject to a point penalty; the details will be announced.
-
-### Final team project
-
-> **Think it. Build it. Ship it.**
-
-The final team project is provisionally **15%** of the course grade. It begins on **February 18** and runs through presentations on **March 11**. Teams will bring together user discovery, design, implementation, testing, and delivery.
-
-Project requirements, milestones, and grading criteria will be announced.
-
-### Lectures
-
-Classes combine discussion and hands-on practice.
-
-### Tentative schedule
-
-| Week | Dates | Topics |
-|---|---|---|
-| 1 | Jan 5, 7 | Course overview, One-Day Startup Tour, and process modeling |
-| 2 | Jan 12, 14 | Programming setup, Git, GitHub, pull requests, and code review |
-| 3 | Jan 19, 21 | User discovery, requirements, project management, and lifecycle models |
-| 4 | Jan 26, 28 | Project management guest lecture, testing, and advanced testing |
-| 5 | Feb 2, 4 | Advanced testing (cont.), code quality, and midterm |
-| 6 | Feb 9, 11 | UI/UX, designer guest lecture, and improv |
-| 7 | Feb 16, 18 | Communication, presentation, guest lecture, and final-project kickoff |
-| 8 | Feb 23, 25 | Security, performance, delivery, operations, and observability |
-| 9 | Mar 2, 4 | Final-project work (cont.) |
-| 10 | Mar 9, 11 | Course review and final-project presentations |
-| Finals week | Mar 18 | Comprehensive final exam |
 
 ## Textbooks and readings
 
