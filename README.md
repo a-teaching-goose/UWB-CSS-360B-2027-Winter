@@ -43,7 +43,7 @@ AI can help turn an idea into a polished demo in hours. But what happens when re
 > “In a world where code generation has become cheap, what has become hard is verification.”  
 > **Satya Nadella**, Microsoft CEO, on [“Software engineering after code becomes cheap”](https://www.youtube.com/watch?v=0NE89Nzfk20&t=770s), *The Pragmatic Engineer* podcast.
 
-In this course, checking the work goes beyond testing code. It includes validating the idea with users, checking that the code works and the tests are trustworthy, monitoring the product in operation, and creating fast feedback loops to learn and improve.
+In this course, "verification" goes beyond testing code. It includes validating the idea with users, checking that the code works and the tests are trustworthy, monitoring the product in operation, and creating fast feedback loops to learn and improve.
 
 Software engineering provides the skills to turn that demo into a product: finding a real problem, working with a team, testing the solution, and keeping it secure and running as it grows. The goal is to build something people can use and depend on.
 
