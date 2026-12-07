@@ -1,5 +1,13 @@
 # CSS 360 B: Software Engineering
 
+## Quick reference
+
+- **Exams:** [Midterm: February 4; final: March 18](#exams-and-grading-rubric) (final time subject to confirmation)
+- [Coursework and grading](#coursework-distribution)
+- [Weekly schedule](#tentative-schedule)
+- [Prerequisites](#prerequisites)
+- [Instructor and contact information](#course-information)
+
 **University of Washington Bothell | Winter 2027 | 5 credits**
 
 ## Course information
@@ -11,14 +19,6 @@
 | **Instructor** | Peng Du ([LinkedIn](https://www.linkedin.com/in/peng-du-ph-d-14b0a11b), [Rate My Professor](https://www.ratemyprofessors.com/professor/2704152)) |
 | **Email** | pengdu@uw.edu |
 | **Office hours** | Tuesdays and Thursdays, 7:15–8:00 p.m. Pacific, before class. Location near UW2 221 to be determined. |
-
-## Quick reference
-
-- **Exams:** [Midterm: February 4; final: March 18](#exams-and-grading-rubric) (final time subject to confirmation)
-- [Coursework and grading](#coursework-distribution)
-- [Weekly schedule](#tentative-schedule)
-- [Prerequisites](#prerequisites)
-- [Instructor and contact information](#course-information)
 
 ## What is software engineering?
 
