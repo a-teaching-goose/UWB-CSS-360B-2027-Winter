@@ -145,7 +145,9 @@ Additional exam rules and the final grading rubric will be announced.
 
 ## Textbooks and readings
 
-All books are **optional**. These references support the course:
+**Main textbook:** Gergely Orosz, [*The Software Engineer’s Guidebook*](https://www.engguidebook.com/). The book covers software engineering practices, collaboration, and professional growth. It is available on [O’Reilly](https://www.oreilly.com/library/view/the-software-engineers/9789083381831/); check [UW Libraries](https://guides.lib.uw.edu/bothell/FAQ/ebooks) for online access. An ebook can also be purchased from the [author](https://gergelyorosz.gumroad.com/l/engguidebook).
+
+**Optional readings:**
 
 - Rob Fitzpatrick, *The Mom Test*, for user discovery and interviews.
 - Titus Winters, Tom Manshreck, and Hyrum Wright, *Software Engineering at Google*, for software engineering practices. [Free online edition](https://abseil.io/resources/swe-book/html/toc.html).
