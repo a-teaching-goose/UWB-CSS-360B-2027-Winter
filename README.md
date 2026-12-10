@@ -34,7 +34,7 @@ CSS 360 surveys the processes, tools, and techniques used in software developmen
 
 ### Gergely Orosz’s perspective
 
-In *The Software Engineer’s Guidebook*, Orosz describes software engineering as a broader process than developing code. It starts with understanding the problem and gathering requirements, then continues through weighing approaches, building and shipping a solution, and maintaining and adapting it as needs change.
+In *The Software Engineer’s Guidebook*, Gergely Orosz, a former software engineer and engineering manager at companies including Microsoft and Uber, describes software engineering as a broader process than developing code. It starts with understanding the problem and gathering requirements, then continues through weighing approaches, building and shipping a solution, and maintaining and adapting it as needs change.
 
 The key word is **engineering**: the goal is to solve a problem, not simply to write code.
 
