@@ -147,7 +147,7 @@ Additional exam rules and the final grading rubric will be announced.
 
 **Main textbook (optional, strongly recommended):** Gergely Orosz, [*The Software Engineer’s Guidebook*](https://www.engguidebook.com/).
 
-I strongly recommend reading or listening to the entire book. It connects many topics in this course, including coding, testing, collaboration, project management, and working with others, to the challenges engineers encounter in real teams. It also shows how an engineer’s responsibilities can grow over a career. Consider purchasing a copy you can return to as you gain experience. The book is optional, and purchasing it is not required.
+I strongly recommend reading or listening to the entire book. It offers practical advice, applicable practices, and ways of thinking that can help you as someone new to the software industry. It connects topics such as coding, testing, collaboration, and project management to the challenges engineers encounter in real teams. Consider purchasing a copy you can return to as you gain experience. The book is optional, and purchasing it is not required.
 
 You can check [UW Libraries](https://guides.lib.uw.edu/bothell/FAQ/ebooks) for online access to the [O’Reilly edition](https://www.oreilly.com/library/view/the-software-engineers/9789083381831/), or purchase the ebook from the [author](https://gergelyorosz.gumroad.com/l/engguidebook). The audiobook is also available on [Spotify](https://open.spotify.com/show/3fZG88euBSGgWx9bpsnwJG); availability and listening allowances depend on your plan and location.
 
