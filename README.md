@@ -151,6 +151,12 @@ I strongly recommend reading or listening to the entire book. Starting a softwar
 
 You can check [UW Libraries](https://guides.lib.uw.edu/bothell/FAQ/ebooks) for online access to the [O’Reilly edition](https://www.oreilly.com/library/view/the-software-engineers/9789083381831/), or purchase the ebook from the [author](https://gergelyorosz.gumroad.com/l/engguidebook). The audiobook is also available on [Spotify](https://open.spotify.com/show/3fZG88euBSGgWx9bpsnwJG); availability and listening allowances depend on your plan and location.
 
+**Conversations with Gergely Orosz:**
+
+- [Gergely Orosz reflects on *The Software Engineer’s Guidebook*](https://podwise.ai/episodes/4193028), *Book Overflow*. Orosz discusses the book.
+- [Growing as a software engineer](https://podcasts.apple.com/il/podcast/growing-as-a-software-engineer-interview/id341623264?i=1000501135885), *The Changelog*. Orosz talks about his engineering journey and career growth.
+- [Software engineering after code becomes cheap](https://www.youtube.com/watch?v=0NE89Nzfk20), *The Pragmatic Engineer*. Orosz interviews Satya Nadella about AI, verification, and the changing work of software engineers.
+
 **Optional readings:**
 
 - Rob Fitzpatrick, *The Mom Test*, for user discovery and interviews.
