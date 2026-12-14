@@ -42,6 +42,38 @@ The key word is **engineering**: the goal is to solve a problem, not simply to w
 
 Software engineering is the practice of using processes, tools, and teamwork to solve real user problems and build software people can use, depend on, and improve over time.
 
+Software development asks **“How do we build it?”** Software engineering also asks questions like these.
+
+**Do we really need to build it? Are we building the right thing?**
+
+- What problem are we solving, and for whom?
+- Are we solving the right problem?
+- Can we solve it without writing new software?
+
+**Can we actually build it?**
+
+- What constraints do we face? What trade-offs are we making?
+- How do we build it together, on time and within budget?
+
+**It works on my machine. Is that good enough?**
+
+- How do we know it works under real-world conditions?
+- What happens when it fails? How do we recover?
+
+**It works today. Will it still work tomorrow?**
+
+- What happens when ten users become ten million?
+- What happens when requirements change?
+- Who will maintain it, and at what cost?
+
+**We shipped it. Did we actually solve the problem?**
+
+- Are people using it?
+- Has it made their lives any better?
+- How do we know?
+
+In this course, you’ll learn to ask these questions and develop the **engineering judgment** to answer them.
+
 ## Why learn software engineering?
 
 AI can help turn an idea into a polished demo in hours. But what happens when real people start using it?
