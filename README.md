@@ -20,6 +20,10 @@
 | **Email** | pengdu@uw.edu |
 | **Office hours** | Tuesdays and Thursdays, 7:15–8:00 p.m. Pacific, before class. Location near UW2 221 to be determined. |
 
+## Prerequisites
+
+Complete **one** of the following: **CSS 133, CSS 143, CSE 143, CSS 162, or CSS 173**. The [UW Bothell course catalog](https://www.washington.edu/students/crscatb/css.html) lists these alternatives.
+
 ## What is software engineering?
 
 ### UW Bothell’s perspective
@@ -97,11 +101,7 @@ By the end of this course, you should be able to:
 - **Operate and evolve software.** Account for security, performance, deployment, monitoring, and recovery from failures.
 - **Communicate engineering decisions.** Explain and defend your choices to technical and nontechnical audiences.
 
-## Prerequisites
-
-Complete **one** of the following: **CSS 133, CSS 143, CSE 143, CSS 162, or CSS 173**. The [UW Bothell course catalog](https://www.washington.edu/students/crscatb/css.html) lists these alternatives.
-
-## How This Course Is Structured
+## How this course is structured
 
 Unlike a typical programming class, we’ll start by touching the hot stove, just a little. Many lessons in software engineering come from practice, often the hard way. Until we’ve felt the heat, it can be hard to care about why a particular practice matters. We’ll begin with an activity called the **“One-Day Startup Tour,”** which gives you a quick, concrete experience of the challenges involved in building software. Then we’ll bring in the skills, methods, and tools that help teams address those challenges.
 
@@ -128,22 +128,6 @@ Assignment policies will be announced.
 ### Lectures
 
 Classes combine discussion and hands-on practice.
-
-### Tentative schedule
-
-| Week | Dates | Topics | Exams and project dates |
-|---|---|---|---|
-| 1 | Jan 5, 7 | Course overview, One-Day Startup Tour, and process modeling | |
-| 2 | Jan 12, 14 | Programming setup, Git, GitHub, pull requests, and code review | |
-| 3 | Jan 19, 21 | User discovery, requirements, project management, and lifecycle models | |
-| 4 | Jan 26, 28 | Project management guest lecture, testing, and advanced testing | |
-| 5 | Feb 2, 4 | Advanced testing (cont.) and code quality | Midterm: Feb 4 |
-| 6 | Feb 9, 11 | UI/UX, designer guest lecture, and improv | |
-| 7 | Feb 16, 18 | Communication, presentation, guest lecture, and final-project kickoff | |
-| 8 | Feb 23, 25 | Security, performance, delivery, operations, and observability | |
-| 9 | Mar 2, 4 | Final-project work (cont.) | |
-| 10 | Mar 9, 11 | Course review | Final project presentations: Mar 11 |
-| Finals week | Mar 18 | | Final exam: Mar 18 |
 
 ### Homework
 
@@ -178,7 +162,25 @@ UW Bothell uses numerical grades from 4.0 to 0.7, plus 0.0. See the [undergradua
 
 Additional exam rules and the final grading rubric will be announced.
 
-## Textbooks and readings
+### Tentative schedule
+
+| Week | Dates | Topics | Exams and project dates |
+|---|---|---|---|
+| 1 | Jan 5, 7 | Course overview, One-Day Startup Tour, and process modeling | |
+| 2 | Jan 12, 14 | Programming setup, Git, GitHub, pull requests, and code review | |
+| 3 | Jan 19, 21 | User discovery, requirements, project management, and lifecycle models | |
+| 4 | Jan 26, 28 | Project management guest lecture, testing, and advanced testing | |
+| 5 | Feb 2, 4 | Advanced testing (cont.) and code quality | Midterm: Feb 4 |
+| 6 | Feb 9, 11 | UI/UX, designer guest lecture, and improv | |
+| 7 | Feb 16, 18 | Communication, presentation, guest lecture, and final-project kickoff | |
+| 8 | Feb 23, 25 | Security, performance, delivery, operations, and observability | |
+| 9 | Mar 2, 4 | Final-project work (cont.) | |
+| 10 | Mar 9, 11 | Course review | Final project presentations: Mar 11 |
+| Finals week | Mar 18 | | Final exam: Mar 18 |
+
+## Course materials and tools
+
+### Textbooks and readings
 
 **Main textbook (optional, strongly recommended):** Gergely Orosz, [*The Software Engineer’s Guidebook*](https://www.engguidebook.com/).
 
@@ -202,21 +204,23 @@ You can check [UW Libraries](https://guides.lib.uw.edu/bothell/FAQ/ebooks) for o
 - Jon Yablonski, *Laws of UX*, for usability and design principles. [Free companion website](https://lawsofux.com/).
 - [Learn Go with Tests](https://quii.gitbook.io/learn-go-with-tests/), for testing and TDD using Go; its principles also apply to Python and Java.
 
-## Computer and development tools
+### Computer and development tools
 
 A computer and internet connection are needed. The course uses **Python, Java, Git, GitHub, and AWS**. Development environment setup will be introduced in Week 2.
 
 Specific software, account, and AWS cost requirements will be announced.
 
-## Class communication
+## Course policies
+
+### Class communication
 
 <img width="50%" alt="Class communication guidance" src="https://github.com/user-attachments/assets/4f468e74-807d-4fbb-b2fe-1efaf254e706" />
 
-## Attendance
+### Attendance
 
 Class attendance is not mandatory, but it is strongly recommended. You are responsible for learning the material covered in class, including material not found in the readings. In-class activities and quizzes may be part of the coursework.
 
-## Responsible use of AI tools
+### Responsible use of AI tools
 
 **No one likes AI slop.**
 
@@ -230,32 +234,33 @@ AI tools can help with exploring ideas, clarifying concepts, practicing, and deb
 
 Assignment-specific instructions, including those for the final team project, will be provided.
 
-## Academic integrity and collaboration
+### Academic integrity and collaboration
 
 - For individual assignments, you may discuss the problem and help each other debug, but write your own work. Ask the instructor if you are unsure what collaboration is allowed.
 - For team assignments and the final team project, collaborate with your teammates as directed and accurately represent your own contributions.
 - Do not collaborate on quizzes or exams.
 - Credit the work and ideas of others. Academic misconduct may be reported through the university process. See [UW Bothell academic integrity guidance](https://www.uwb.edu/stem/undergraduate/resources/policies-and-procedures).
 
-## Classroom conduct
+### Classroom conduct
 
 Questions, participation, and different perspectives are welcome. Please respect your classmates, use devices for class activities, avoid distracting others, and silence your phone. If you need to take a call, arrive late, or leave early, please do so quietly.
 
-## Disability accommodations
+## Accommodations and student support
+
+### Disability accommodations
 
 If you have established accommodations, activate them through MyDRS and contact the instructor so we can discuss how they apply in this class. If you need accommodations, contact [Disability Resources for Students](https://www.uwb.edu/student-affairs/drs) at [uwbdrs@uw.edu](mailto:uwbdrs@uw.edu) or 425-352-5426.
 
-## Religious accommodations
+### Religious accommodations
 
 UW provides reasonable accommodation for absences or significant hardship due to faith, conscience, or organized religious activities. See the [UW religious accommodations policy](https://registrar.washington.edu/staff-faculty/religious-accommodations-policy/) and submit the request during the first two weeks of the course, as described in the policy.
 
-## Weather and emergency preparedness
+### Weather and emergency preparedness
 
 For weather-related campus closures, check the [UW Bothell website](https://www.uwb.edu/) or call the campus information hotline at 425-352-3333. Class activities will be rescheduled as needed. Review the university’s [emergency preparedness resources](https://www.uwb.edu/safety/are-you-ready).
 
-## Student support
+### Student support
 
 Students of all backgrounds and experiences are welcome. Veteran students are welcome to contact the instructor about support in their transition to higher education.
 
 For academic support, counseling, accessibility, safety, and additional resources, see [UW Bothell School of STEM undergraduate policies and resources](https://www.uwb.edu/stem/undergraduate/resources/policies-and-procedures).
-
