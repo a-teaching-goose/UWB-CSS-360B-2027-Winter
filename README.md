@@ -129,6 +129,8 @@ Assignment policies will be announced.
 
 Classes combine discussion and hands-on practice.
 
+I’ll make every effort to record each lecture. Recordings are usually available within two hours after class ends, but I can’t guarantee that every lecture will be recorded or that recordings will be posted within that time.
+
 ### Homework
 
 Homework will provide practice with engineering topics such as code review, security, performance, UI/UX, and monitoring. Homework will use GitHub and Canvas, with submission instructions introduced in class. Late work is subject to a point penalty; the details will be announced.
