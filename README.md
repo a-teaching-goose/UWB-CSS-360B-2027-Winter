@@ -10,6 +10,10 @@
 
 **University of Washington Bothell | Winter 2027 | 5 credits**
 
+What does it take to go from writing your first piece of code at a software company to leading a team that delivers a product?
+
+In this course, you’ll experience that journey through hands-on exercises, real-world engineering problems, and a team project. Along the way, you’ll encounter the kinds of decisions, mistakes, and responsibilities that shape a software engineer’s career.
+
 ## Course information
 
 | | |
@@ -100,13 +104,13 @@ By the end of this course, you should be able to:
 - **Evaluate quality.** Write maintainable code, design automated tests, and assess whether a solution meets its requirements and users’ needs.
 - **Operate and evolve software.** Account for security, performance, deployment, monitoring, and recovery from failures.
 - **Communicate engineering decisions.** Explain and defend your choices to technical and nontechnical audiences.
-- **Take ownership.** Recognize how engineering responsibilities change as you progress from implementing individual tasks to owning features, systems, projects, and products.
+- **Take ownership.** Identify risks, communicate problems, follow through on commitments, and take responsibility for the results of your work.
 
 ## How this course is structured
 
 Unlike a typical programming class, we’ll start by touching the hot stove, just a little. Many lessons in software engineering come from practice, often the hard way. Until we’ve felt the heat, it can be hard to care about why a particular practice matters. We’ll begin with an activity called the **“One-Day Startup Tour,”** which gives you a quick, concrete experience of the challenges involved in building software. Then we’ll bring in the skills, methods, and tools that help teams address those challenges.
 
-Throughout the quarter, we’ll follow a journey that loosely mirrors career progression in a software company. We’ll start with the responsibilities of a software developer and gradually take on those of a Software Engineer I, Software Engineer II, Senior Software Engineer, and Tech Lead. Along the way, we’ll explore full-stack development and eventually step into the roles of project and product managers.
+We’ll follow the growing responsibilities of a software developer, Software Engineer I, Software Engineer II, Senior Software Engineer, and Tech Lead. We’ll practice full-stack development throughout the quarter and explore software development from the perspectives of project managers and product managers.
 
 As your responsibilities grow, so does the scope of the problems you’re expected to solve.
 
@@ -184,7 +188,7 @@ Additional exam rules and the final grading rubric will be announced.
 | 4 | Jan 26, 28 | Project management guest lecture, testing, and advanced testing | |
 | 5 | Feb 2, 4 | Advanced testing (cont.) and code quality | Midterm: Feb 4 |
 | 6 | Feb 9, 11 | UI/UX, designer guest lecture, and improv | |
-| 7 | Feb 16, 18 | Communication, presentation, guest lecture, and final-project kickoff | |
+| 7 | Feb 16, 18 | Communication, presentation, guest lecture, and final-project kickoff | Final project kickoff: Feb 18 |
 | 8 | Feb 23, 25 | Security, performance, delivery, operations, and observability | |
 | 9 | Mar 2, 4 | Final-project work (cont.) | |
 | 10 | Mar 9, 11 | Course review | Final project presentations: Mar 11 |
