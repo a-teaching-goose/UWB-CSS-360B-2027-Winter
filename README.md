@@ -129,7 +129,7 @@ Assignment policies will be announced.
 
 Classes combine discussion and hands-on practice.
 
-I’ll make every effort to record each lecture. Recordings are usually available within two hours after class ends, but I can’t guarantee that every lecture will be recorded or that recordings will be posted within that time.
+I’ll make every effort to record each lecture on Zoom. Recordings are usually available within two hours after class ends, but I can’t guarantee that every lecture will be recorded or that recordings will be posted within that time.
 
 ### Homework
 
