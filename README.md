@@ -36,11 +36,11 @@ CSS 360 surveys the processes, tools, and techniques used in software developmen
 
 Gergely Orosz (a former software engineer and engineering manager at Microsoft and Uber, and author of our recommended reading, [*The Software Engineer’s Guidebook*](#textbooks-and-readings)) describes software engineering as a broader process than developing code. It starts with understanding the problem and gathering requirements, then continues through weighing approaches, building and shipping a solution, and maintaining and adapting it as needs change.
 
-The key word is **engineering**: the goal is to solve a problem, not simply to write code.
-
 ### Our perspective
 
 Software engineering is the practice of using processes, tools, and teamwork to solve real user problems and build software people can use, depend on, and improve over time.
+
+The key word is **engineering**: the goal is to solve a problem, not simply to write code.
 
 While "software development" asks **“How do we build it?”**, software engineering also asks questions like these:
 
