@@ -38,16 +38,13 @@ Gergely Orosz (a former software engineer and engineering manager at Microsoft a
 
 ### Our perspective
 
-Software engineering is the practice of using processes, tools, and teamwork to solve real user problems and build software people can use, depend on, and improve over time.
+The key word in software engineering is **engineering**. At its core, engineering is about solving problems. Writing code is one of the tools we use to solve them.
 
-The key word is **engineering**: the goal is to solve a problem, not simply to write code.
-
-While "software development" asks **“How do we build it?”**, software engineering also asks questions like these:
+While software development asks **“How do we build it?”**, software engineering also asks questions like these:
 
 **Do we really need to build it? Are we building the right thing?**
 
 - What problem are we solving, and for whom?
-- Are we solving the right problem?
 - Can we solve it without writing new software?
 
 **Can we actually build it?**
@@ -72,7 +69,7 @@ While "software development" asks **“How do we build it?”**, software engine
 - Has it made their lives any better?
 - How do we know?
 
-In this course, you’ll learn to ask these questions and develop the **engineering judgment** to answer them.
+Learning to ask these questions and developing the **engineering judgment** to answer them is what this course is about.
 
 ## Why learn software engineering?
 
@@ -81,11 +78,13 @@ AI can help turn an idea into a polished demo in hours. But what happens when re
 > “In a world where code generation has become cheap, what has become hard is verification.”  
 > **Satya Nadella**, Microsoft CEO, on [“Software engineering after code becomes cheap”](https://www.youtube.com/watch?v=0NE89Nzfk20&t=770s), *The Pragmatic Engineer* podcast.
 
-In this course, "verification" goes beyond testing code. It includes validating the idea with users, checking that the code works and the tests are trustworthy, monitoring the product in operation, and creating fast feedback loops to learn and improve.
+As AI makes writing code increasingly accessible, your ability to identify the right problems, make sound engineering decisions, and evaluate the solutions AI produces becomes increasingly valuable. You are still responsible for what you deliver.
 
-Software engineering provides the skills to turn that demo into a product: finding a real problem, working with a team, testing the solution, and keeping it secure and running as it grows. The goal is to build something people can use and depend on.
+In a typical programming assignment, someone has already defined the problem, written the requirements, set the deadline, and established the grading criteria. In the software industry, figuring out what the problem is, what the requirements should be, how long the work will take, and what success looks like may all be part of your job.
 
-The course covers the processes, tools, and teamwork behind building software: understanding users, defining requirements, planning work, writing and testing code, reviewing changes, and delivering and operating a product. These practices help teams build the right solution and keep it useful as needs change.
+As you progress in your career, your success will increasingly depend on your ability to deliver successful projects, collaborate with others, navigate uncertainty, and take ownership of outcomes. These are also qualities that earn you trust, greater responsibility, and opportunities for advancement.
+
+**The goal of this course is to give you a head start in developing those skills and that mindset before you enter the industry.**
 
 ## Course objectives
 
