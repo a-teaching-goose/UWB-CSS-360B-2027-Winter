@@ -134,7 +134,7 @@ The following coursework weights are **provisional**.
 | Final exam | 25% |
 | Final team project | 15% |
 | Class participation and small assignments | 5% |
-| Homework and remaining coursework | 20% (allocation to be determined) |
+| Homework and remaining coursework | 20% |
 | **Total** | **100%** |
 
 Assignment policies will be announced.
