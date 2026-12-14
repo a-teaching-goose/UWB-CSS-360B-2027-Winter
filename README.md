@@ -86,18 +86,16 @@ As you progress in your career, your success will increasingly depend on your ab
 
 **The goal of this course is to give you a head start in developing those skills and that mindset before you enter the industry.**
 
-## Course objectives
+## What you’ll be able to do
 
-By the end of the course, students should be able to:
+By the end of this course, you should be able to:
 
-- Interview users, identify their needs, and turn findings into requirements.
-- Plan work, select an appropriate development approach, and identify MVP features for a new idea.
-- Use Git and GitHub to collaborate through branches, pull requests, and code reviews.
-- Design and automate tests, evaluate test quality, and explain verification and validation.
-- Apply practices for readable, maintainable, and robust code.
-- Create mockups and prototypes and apply usability and visual design principles.
-- Consider security, performance, deployment, monitoring, and incident response.
-- Collaborate, handle disagreements, and present ideas to an audience.
+- **Define a problem.** Interview users, gather requirements, and determine what belongs in a minimum viable product (MVP).
+- **Design a solution.** Evaluate alternatives, make trade-offs, and create mockups and prototypes.
+- **Deliver as a team.** Plan and manage work, collaborate through GitHub, review code, and resolve disagreements.
+- **Evaluate quality.** Write maintainable code, design automated tests, and assess whether a solution meets its requirements and users’ needs.
+- **Operate and evolve software.** Account for security, performance, deployment, monitoring, and recovery from failures.
+- **Communicate engineering decisions.** Explain and defend your choices to technical and nontechnical audiences.
 
 ## Prerequisites
 
