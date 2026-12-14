@@ -42,7 +42,7 @@ The key word is **engineering**: the goal is to solve a problem, not simply to w
 
 Software engineering is the practice of using processes, tools, and teamwork to solve real user problems and build software people can use, depend on, and improve over time.
 
-Software development asks **“How do we build it?”** Software engineering also asks questions like these.
+While "software development" asks **“How do we build it?”**, software engineering also asks questions like these:
 
 **Do we really need to build it? Are we building the right thing?**
 
