@@ -86,7 +86,7 @@ As AI makes writing code increasingly accessible, your ability to identify the r
 
 In a typical programming assignment, someone has already defined the problem, written the requirements, set the deadline, and established the grading criteria. In the software industry, figuring out what the problem is, what the requirements should be, how long the work will take, and what success looks like may all be part of your job.
 
-As you progress in your career, your success will increasingly depend on your ability to deliver successful projects, collaborate with others, navigate uncertainty, and take ownership of outcomes. These are also qualities that earn you trust, greater responsibility, and opportunities for advancement.
+As you progress in your career, the problems you’re given will become less defined, the decisions you make will affect more people, and your responsibilities will extend beyond your own code. Your ability to navigate uncertainty, make sound engineering decisions, and help others succeed will increasingly determine your opportunities for advancement.
 
 **The goal of this course is to give you a head start in developing those skills and that mindset before you enter the industry.**
 
@@ -100,12 +100,22 @@ By the end of this course, you should be able to:
 - **Evaluate quality.** Write maintainable code, design automated tests, and assess whether a solution meets its requirements and users’ needs.
 - **Operate and evolve software.** Account for security, performance, deployment, monitoring, and recovery from failures.
 - **Communicate engineering decisions.** Explain and defend your choices to technical and nontechnical audiences.
+- **Take ownership.** Recognize how engineering responsibilities change as you progress from implementing individual tasks to owning features, systems, projects, and products.
 
 ## How this course is structured
 
 Unlike a typical programming class, we’ll start by touching the hot stove, just a little. Many lessons in software engineering come from practice, often the hard way. Until we’ve felt the heat, it can be hard to care about why a particular practice matters. We’ll begin with an activity called the **“One-Day Startup Tour,”** which gives you a quick, concrete experience of the challenges involved in building software. Then we’ll bring in the skills, methods, and tools that help teams address those challenges.
 
-Learning the skills is only part of the course. Through the final project and other projects, you’ll apply what you learn to real work, make decisions, and learn from the results. Our hope is that when these same problems show their dark side in your future work, you’ll have a moment of déjà vu and think, **“I got this. I’ve seen it.”**
+Throughout the quarter, we’ll follow a journey that loosely mirrors career progression in a software company. We’ll start with the responsibilities of a software developer and gradually take on those of a Software Engineer I, Software Engineer II, Senior Software Engineer, and Tech Lead. Along the way, we’ll explore full-stack development and eventually step into the roles of project and product managers.
+
+As your responsibilities grow, so does the scope of the problems you’re expected to solve.
+
+- First, someone tells you what to build and how to build it.
+- Then, someone tells you what to build, and you figure out how.
+- Then, someone tells you the problem, and you figure out what to build.
+- Eventually, you’re expected to figure out which problems are worth solving in the first place.
+
+You’ll experience this progression through lectures, hands-on exercises, homework, and the final team project. You’ll apply what you learn to real work, make decisions, and learn from the results. Our hope is that when these same problems show their dark side in your future work, you’ll have a moment of déjà vu and think, **“I got this. I’ve seen it.”**
 
 ## Coursework
 
@@ -186,7 +196,7 @@ Additional exam rules and the final grading rubric will be announced.
 
 **Main textbook (optional, strongly recommended):** Gergely Orosz, [*The Software Engineer’s Guidebook*](https://www.engguidebook.com/).
 
-I strongly recommend reading or listening to the entire book. Starting a software career involves more than writing code: you need to help your team deliver, work well with others, and take ownership of your work. This book offers practical advice and ways of thinking you can use from the start. It can help you build habits that contribute to successful projects and prepare you to take on more responsibility and grow toward promotion. Consider purchasing a copy you can return to as you gain experience. The book is optional, and purchasing it is not required.
+I strongly recommend reading or listening to the entire book. Starting a software career involves more than writing code: you need to help your team deliver, work well with others, and take ownership of your work. This book offers practical advice and ways of thinking you can use from the start. It can help you build habits that contribute to successful projects and prepare you to take on more responsibility and grow toward promotion. The book also follows a career progression similar to the one we use to structure this course, making it a useful companion throughout the quarter and beyond. Consider purchasing a copy you can return to as you gain experience. The book is optional, and purchasing it is not required.
 
 You can check [UW Libraries](https://guides.lib.uw.edu/bothell/FAQ/ebooks) for online access to the [O’Reilly edition](https://www.oreilly.com/library/view/the-software-engineers/9789083381831/), or purchase the ebook from the [author](https://gergelyorosz.gumroad.com/l/engguidebook). The audiobook is also available on [Spotify](https://open.spotify.com/show/3fZG88euBSGgWx9bpsnwJG); availability and listening allowances depend on your plan and location.
 
