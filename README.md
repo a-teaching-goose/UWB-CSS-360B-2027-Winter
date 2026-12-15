@@ -135,12 +135,12 @@ The following coursework weights are **provisional**.
 
 | Coursework | Grading percentage |
 |---|---:|
-| Quizzes | 15% |
-| Midterm exam | 20% |
 | Final exam | 25% |
+| Midterm exam | 20% |
+| Homework and remaining coursework | 20% |
+| Quizzes | 15% |
 | Final team project | 15% |
 | Class participation and small assignments | 5% |
-| Homework and remaining coursework | 20% |
 | **Total** | **100%** |
 
 Assignment policies will be announced.
