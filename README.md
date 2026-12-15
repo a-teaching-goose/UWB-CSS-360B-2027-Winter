@@ -127,6 +127,17 @@ As your responsibilities grow, so does the scope of the problems you’re expect
 
 You’ll experience this progression through lectures, hands-on exercises, homework, and the final team project. You’ll apply what you learn to real work, make decisions, and learn from the results. Our hope is that when these same problems show their dark side in your future work, you’ll have a moment of déjà vu and think, **“I got this. I’ve seen it.”**
 
+## How you’ll learn
+
+You’ll spend much of your class time building software and reviewing the decisions you made along the way. For most topics, we’ll follow this sequence.
+
+1. **Lecture.** We’ll start with a short lecture on the key ideas and techniques you’ll use in the project.
+2. **Project.** You’ll put those ideas to work on a small project, make trade-offs, and see what happens.
+3. **Review.** We’ll hold a postmortem together. What did you expect? What actually happened? You’ll compare approaches with classmates and decide what you’d do differently next time.
+4. **Reading.** After the review, I’ll recommend optional readings so you can compare experienced engineers’ advice with what you just tried.
+
+Why read last? Imagine watching someone struggle to use a feature you thought was obvious. After you’ve seen where they got stuck and discussed why, you’ll bring a specific question to a reading on usability. **How could I have spotted that problem sooner?**
+
 ## Coursework
 
 ### Coursework distribution
