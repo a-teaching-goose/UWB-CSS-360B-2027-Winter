@@ -1,5 +1,7 @@
 # CSS 360 B: Software Engineering (Winter 2027)
 
+> **This syllabus is a work in progress.** Course details are tentative and may change. If you spot an issue or have a question, please [join our class Discord](https://discord.gg/QjMmZ3W2R8) and let us know.
+
 ## Quick reference
 
 - **Exams:** [Midterm: February 4; final: March 18](#exams-and-grading-rubric) (final time subject to confirmation)
@@ -22,6 +24,7 @@ In this course, you’ll experience that journey through hands-on exercises, rea
 | **Location** | UW2 221 |
 | **Instructor** | Peng Du ([LinkedIn](https://www.linkedin.com/in/peng-du-ph-d-14b0a11b), [Rate My Professor](https://www.ratemyprofessors.com/professor/2704152)) |
 | **Email** | pengdu@uw.edu |
+| **Discord** | [Join the CSS 360 B Discord server](https://discord.gg/QjMmZ3W2R8) |
 | **Office hours** | Tuesdays and Thursdays, 7:15–8:00 p.m. Pacific, before class. Location near UW2 221 to be determined. |
 
 ## Prerequisites
