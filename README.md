@@ -44,6 +44,12 @@ CSS 360 surveys the processes, tools, and techniques used in software developmen
 
 Gergely Orosz (a former software engineer and engineering manager at Microsoft and Uber, and author of our recommended reading, [*The Software Engineer’s Guidebook*](#textbooks-and-readings)) describes software engineering as a broader process than developing code. It starts with understanding the problem and gathering requirements, then continues through weighing approaches, building and shipping a solution, and maintaining and adapting it as needs change.
 
+### *The Mythical Man-Month* perspective
+
+In [“The Tar Pit”](https://cs.brown.edu/courses/cs190/2008/documents/mmm/chapter1.pdf), the opening chapter of *The Mythical Man-Month*, Frederick Brooks asks what it takes to turn a program that works for its author into software that other people can use, maintain, and integrate into a larger system. A central part of software engineering is **understanding where complexity comes from and deciding how to manage it**.
+
+In his essay [“No Silver Bullet”](https://web.cse.msu.edu/~cse870/Materials/Brooks-NoSilverBullet.pdf), Brooks distinguishes between **essential complexity**, which comes from the problem itself, and **accidental complexity**, which comes from how we build the solution. Suppose you’re building a course registration system. AI can help you write the code for a waitlist. But who gets the next open seat when one student joined the list first and another needs the course to graduate? As an engineer, you need to uncover that conflict, work with the people responsible for the policy, and verify that the system applies it correctly.
+
 ### Our perspective
 
 The key word in software engineering is **engineering**. At its core, engineering is about solving problems. Writing code is one of the tools we use to solve them.
