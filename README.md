@@ -135,11 +135,11 @@ The following coursework weights are **provisional**.
 
 | Coursework | Grading percentage |
 |---|---:|
-| Final exam | 25% |
-| Midterm exam | 20% |
-| Homework and remaining coursework | 20% |
-| Quizzes | 15% |
-| Final team project | 15% |
+| Homework | 30% |
+| Final team project | 20% |
+| Final exam | 20% |
+| Midterm exam | 15% |
+| Quizzes | 10% |
 | Class participation and small assignments | 5% |
 | **Total** | **100%** |
 
@@ -157,13 +157,13 @@ Homework will provide practice with engineering topics such as code review, secu
 
 ### Quizzes
 
-Quizzes account for a provisional **15%** of the course grade.
+Quizzes account for a provisional **10%** of the course grade.
 
 ### Final team project
 
 > **Think it. Build it. Ship it.**
 
-The final team project is provisionally **15%** of the course grade. It begins on **February 18** and runs through presentations on **March 11**. Teams will bring together user discovery, design, implementation, testing, and delivery.
+The final team project is provisionally **20%** of the course grade. It begins on **February 18** and runs through presentations on **March 11**. Teams will bring together user discovery, design, implementation, testing, and delivery.
 
 Project requirements, milestones, and grading criteria will be announced.
 
