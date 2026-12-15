@@ -136,7 +136,7 @@ You’ll spend much of your class time building software and reviewing the decis
 3. **Review.** We’ll hold a postmortem together. What did you expect? What actually happened? You’ll compare approaches with classmates and decide what you’d do differently next time.
 4. **Reading.** After the review, I’ll recommend optional readings so you can compare experienced engineers’ advice with what you just tried.
 
-Why read last? Imagine watching someone struggle to use a feature you thought was obvious. After you’ve seen where they got stuck and discussed why, you’ll bring a specific question to a reading on usability. **How could I have spotted that problem sooner?**
+The hard truth is that most of us don’t really care about software engineering best practices until we’ve “touched the hot stove” ourselves. That’s why we’ll keep lectures short, give you a chance to feel the heat on a small project, then use the postmortem and optional readings to figure out what you’ll do differently next time.
 
 ## Coursework
 
