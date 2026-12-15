@@ -127,7 +127,7 @@ As your responsibilities grow, so does the scope of the problems you’re expect
 
 You’ll experience this progression through lectures, hands-on exercises, homework, and the final team project. You’ll apply what you learn to real work, make decisions, and learn from the results. Our hope is that when these same problems show their dark side in your future work, you’ll have a moment of déjà vu and think, **“I got this. I’ve seen it.”**
 
-## How you’ll learn
+## What to expect in class
 
 You’ll spend much of your class time building software and reviewing the decisions you made along the way. For most topics, we’ll follow this sequence.
 
