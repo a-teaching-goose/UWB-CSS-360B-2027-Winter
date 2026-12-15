@@ -133,10 +133,10 @@ You’ll spend much of your class time building software and reviewing the decis
 
 1. **Lecture.** We’ll start with a short lecture on the key ideas and techniques you’ll use in the project.
 2. **Project.** You’ll put those ideas to work on a small project, make trade-offs, and see what happens.
-3. **Review.** We’ll hold a postmortem together. What did you expect? What actually happened? You’ll compare approaches with classmates and decide what you’d do differently next time.
+3. **Review.** We’ll hold a review session together. What did you expect? What actually happened? You’ll compare approaches with classmates and decide what you’d do differently next time.
 4. **Reading.** After the review, I’ll recommend optional readings so you can compare experienced engineers’ advice with what you just tried.
 
-The hard truth is that most of us don’t really care about software engineering best practices until we’ve “touched the hot stove” ourselves. That’s why we’ll keep lectures short, give you a chance to feel the heat on a small project, then use the postmortem and optional readings to figure out what you’ll do differently next time.
+The hard truth is that most of us don’t really care about software engineering best practices until we’ve “touched the hot stove” ourselves. That’s why we’ll keep lectures short, give you a chance to feel the heat on a small project, then use the review session and optional readings to figure out what you’ll do differently next time.
 
 ## Coursework
 
