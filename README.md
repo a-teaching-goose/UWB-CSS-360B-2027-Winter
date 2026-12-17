@@ -4,11 +4,16 @@
 
 ## Quick reference
 
-- **Exams:** [Midterm: February 4; final: March 18](#exams-and-grading-rubric) (final time subject to confirmation)
-- [Coursework and grading](#coursework-distribution)
-- [Weekly schedule](#tentative-schedule)
-- [Prerequisites](#prerequisites)
-- [Instructor and contact information](#course-information)
+**[Tentative schedule](#tentative-schedule)** · **[Exams and grading rubric](#exams-and-grading-rubric)** · Midterm February 4 · Final March 18 (time subject to confirmation)
+
+| Section | Jump to |
+| --- | --- |
+| **[Course information](#course-information)** | [Prerequisites](#prerequisites) · [What you’ll be able to do](#what-youll-be-able-to-do) · [How this course is structured](#how-this-course-is-structured) · [What to expect in class](#what-to-expect-in-class) |
+| **[What is software engineering?](#what-is-software-engineering)** | [UW Bothell’s perspective](#uw-bothells-perspective) · [Google’s perspective](#googles-perspective) · [Gergely Orosz’s perspective](#gergely-oroszs-perspective) · [*The Mythical Man-Month* perspective](#the-mythical-man-month-perspective) · [Our perspective](#our-perspective) · [Why learn software engineering?](#why-learn-software-engineering) |
+| **[Coursework](#coursework)** | [Coursework distribution](#coursework-distribution) · [Lectures](#lectures) · [Homework](#homework) · [Quizzes](#quizzes) · [Final team project](#final-team-project) |
+| **[Course materials and tools](#course-materials-and-tools)** | [Textbooks and readings](#textbooks-and-readings) · [Computer and development tools](#computer-and-development-tools) |
+| **[Course policies](#course-policies)** | [Class communication](#class-communication) · [Attendance](#attendance) · [Responsible use of AI tools](#responsible-use-of-ai-tools) · [Academic integrity and collaboration](#academic-integrity-and-collaboration) · [Classroom conduct](#classroom-conduct) |
+| **[Accommodations and student support](#accommodations-and-student-support)** | [Disability accommodations](#disability-accommodations) · [Religious accommodations](#religious-accommodations) · [Weather and emergency preparedness](#weather-and-emergency-preparedness) · [Student support](#student-support) |
 
 **University of Washington Bothell | Winter 2027 | 5 credits**
 
