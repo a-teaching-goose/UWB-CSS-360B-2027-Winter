@@ -171,7 +171,7 @@ You’ll experience this progression through lectures, hands-on exercises, homew
 
 ### What to expect in class
 
-You’ll spend much of your class time building software and reviewing the decisions you made along the way. For most topics, we’ll follow this sequence.
+You’ll spend much of your class time building software solutions to real-world problems and reviewing the decisions you make along the way. For most topics, we’ll follow this sequence.
 
 1. **Lecture.** We’ll start with a short lecture on the key ideas and techniques you’ll use in the project.
 2. **Project.** You’ll put those ideas to work on a small project, make trade-offs, and see what happens.
