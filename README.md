@@ -156,7 +156,7 @@ By the end of this course, you should be able to:
 
 ### How this course is structured
 
-Unlike a typical programming class, we’ll start by touching the hot stove, just a little. Many lessons in software engineering come from practice, often the hard way. Until we’ve felt the heat, it can be hard to care about why a particular practice matters. We’ll begin with an activity called the **“One-Day Startup Tour,”** which gives you a quick, concrete experience of the challenges involved in building software. Then we’ll bring in the skills, methods, and tools that help teams address those challenges.
+Unlike a typical programming class, we’ll start by first "touching the hot stove", just a little. Many lessons in software engineering come from practice, often the hard way. Until we’ve felt the heat, it can be hard to care about why a particular practice matters. We’ll begin with an activity called the **“One-Day Startup Tour,”** which gives you a quick, concrete experience of the challenges involved in building software. Then we’ll bring in the skills, methods, and tools that help teams address those challenges.
 
 We’ll follow the growing responsibilities of a software developer, Software Engineer I, Software Engineer II, Senior Software Engineer, and Tech Lead. We’ll practice full-stack development throughout the quarter and explore software development from the perspectives of project managers and product managers.
 
