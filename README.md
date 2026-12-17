@@ -1,27 +1,30 @@
 # CSS 360 B: Software Engineering (Winter 2027)
 
-> **This syllabus is a work in progress until our first lecture on January 5.** If you spot an issue or have a question or comment, please [email the teacher at pengdu@uw.edu](mailto:pengdu@uw.edu) or [join our class Discord](https://discord.gg/QjMmZ3W2R8) to discuss.
-
-## Quick reference
-
-**[Tentative schedule](#tentative-schedule)** · **[Exams and grading rubric](#exams-and-grading-rubric)** · Midterm February 4 · Final March 18 (time subject to confirmation)
-
-| Section | Jump to |
-| --- | --- |
-| **[Course information](#course-information)** | [Prerequisites](#prerequisites) · [What you’ll be able to do](#what-youll-be-able-to-do) · [How this course is structured](#how-this-course-is-structured) · [What to expect in class](#what-to-expect-in-class) |
-| **[What is software engineering?](#what-is-software-engineering)** | [UW Bothell’s perspective](#uw-bothells-perspective) · [Google’s perspective](#googles-perspective) · [Gergely Orosz’s perspective](#gergely-oroszs-perspective) · [*The Mythical Man-Month* perspective](#the-mythical-man-month-perspective) · [Our perspective](#our-perspective) · [Why learn software engineering?](#why-learn-software-engineering) |
-| **[Coursework](#coursework)** | [Coursework distribution](#coursework-distribution) · [Lectures](#lectures) · [Homework](#homework) · [Quizzes](#quizzes) · [Final team project](#final-team-project) |
-| **[Course materials and tools](#course-materials-and-tools)** | [Textbooks and readings](#textbooks-and-readings) · [Computer and development tools](#computer-and-development-tools) |
-| **[Course policies](#course-policies)** | [Class communication](#class-communication) · [Attendance](#attendance) · [Responsible use of AI tools](#responsible-use-of-ai-tools) · [Academic integrity and collaboration](#academic-integrity-and-collaboration) · [Classroom conduct](#classroom-conduct) |
-| **[Accommodations and student support](#accommodations-and-student-support)** | [Disability accommodations](#disability-accommodations) · [Religious accommodations](#religious-accommodations) · [Weather and emergency preparedness](#weather-and-emergency-preparedness) · [Student support](#student-support) |
-
 **University of Washington Bothell | Winter 2027 | 5 credits**
 
 What does it take to go from writing your first piece of code at a software company to leading a team that delivers a product?
 
 In this course, you’ll experience that journey through hands-on exercises, real-world engineering problems, and a team project. Along the way, you’ll encounter the kinds of decisions, mistakes, and responsibilities that shape a software engineer’s career.
 
-## Course information
+> **This syllabus is a work in progress until our first lecture on January 5.** If you spot an issue or have a question or comment, please [email the teacher at pengdu@uw.edu](mailto:pengdu@uw.edu) or [join our class Discord](https://discord.gg/QjMmZ3W2R8) to discuss.
+
+## Quick reference
+
+**[Weekly schedule](#tentative-schedule)** · **[Midterm on February 4 and final on March 18](#midterm-and-final-exams)** (final time subject to confirmation) · **[Grade distribution](#grade-distribution)**
+
+| Section | Jump to |
+| --- | --- |
+| **[1. Course information](#1-course-information)** | [Instructor and contact information](#instructor-and-contact-information) · [Prerequisites](#prerequisites) · [Class communication](#class-communication) |
+| **[2. Course overview](#2-course-overview)** | [Why learn software engineering?](#why-learn-software-engineering) · [What is software engineering?](#what-is-software-engineering) ([UW Bothell](#uw-bothells-perspective), [Google](#googles-perspective), [Gergely Orosz](#gergely-oroszs-perspective), [*The Mythical Man-Month*](#the-mythical-man-month-perspective), [Our perspective](#our-perspective)) · [What you’ll be able to do](#what-youll-be-able-to-do) · [How this course is structured](#how-this-course-is-structured) · [What to expect in class](#what-to-expect-in-class) |
+| **[3. Course schedule](#3-course-schedule)** | [Tentative schedule](#tentative-schedule) |
+| **[4. Coursework and grading](#4-coursework-and-grading)** | [Grade distribution](#grade-distribution) · [Lectures](#lectures) · [Homework](#homework) · [Quizzes](#quizzes) · [Midterm and final exams](#midterm-and-final-exams) · [Final team project](#final-team-project) · [Grading rubric](#grading-rubric) |
+| **[5. Course materials and tools](#5-course-materials-and-tools)** | [Textbooks and readings](#textbooks-and-readings) · [Computer and development tools](#computer-and-development-tools) |
+| **[6. Course policies](#6-course-policies)** | [Attendance](#attendance) · [Responsible use of AI tools](#responsible-use-of-ai-tools) · [Academic integrity and collaboration](#academic-integrity-and-collaboration) · [Classroom conduct](#classroom-conduct) |
+| **[7. Accommodations and student support](#7-accommodations-and-student-support)** | [Disability accommodations](#disability-accommodations) · [Religious accommodations](#religious-accommodations) · [Weather and emergency preparedness](#weather-and-emergency-preparedness) · [Student support](#student-support) |
+
+## 1. Course information
+
+### Instructor and contact information
 
 | | |
 |---|---|
@@ -32,33 +35,77 @@ In this course, you’ll experience that journey through hands-on exercises, rea
 | **Discord** | [Join the CSS 360 B Discord server](https://discord.gg/QjMmZ3W2R8) |
 | **Office hours** | Tuesdays and Thursdays, 7:15–8:00 p.m. Pacific, before class. Location near UW2 221 to be determined. |
 
-## Prerequisites
+### Prerequisites
 
 Complete **one** of the following: **CSS 133, CSS 143, CSE 143, CSS 162, or CSS 173**. The [UW Bothell course catalog](https://www.washington.edu/students/crscatb/css.html) lists these alternatives.
 
-## What is software engineering?
+### Class communication
 
-### UW Bothell’s perspective
+<img width="50%" alt="Class communication guidance" src="https://github.com/user-attachments/assets/4f468e74-807d-4fbb-b2fe-1efaf254e706" />
+
+## 2. Course overview
+
+### Why learn software engineering?
+
+AI can help turn an idea into a polished demo in hours. But what happens when real people start using it?
+
+> “In a world where code generation has become cheap, what has become hard is verification.”  
+> **Satya Nadella**, Microsoft CEO, on [“Software engineering after code becomes cheap”](https://www.youtube.com/watch?v=0NE89Nzfk20&t=770s), *The Pragmatic Engineer* podcast.
+
+As AI makes writing code increasingly accessible, your ability to identify the right problems, make sound engineering decisions, and evaluate the solutions AI produces becomes increasingly valuable. You are still responsible for what you deliver.
+
+In a typical programming assignment, someone has already defined the problem, written the requirements, set the deadline, and established the grading criteria. In the software industry, figuring out what the problem is, what the requirements should be, how long the work will take, and what success looks like may all be part of your job.
+
+As you progress in your career, the problems you’re given will become less defined, the decisions you make will affect more people, and your responsibilities will extend beyond your own code. Your ability to navigate uncertainty, make sound engineering decisions, and help others succeed will increasingly determine your opportunities for advancement.
+
+**The goal of this course is to give you a head start in developing those skills and that mindset before you enter the industry.**
+
+### What is software engineering?
+
+#### UW Bothell’s perspective
+
+<details>
+<summary>Course catalog description</summary>
 
 CSS 360 surveys the processes, tools, and techniques used in software development and quality assurance. Topics include lifecycle and process models, requirements analysis and specification, quality assurance, verification and validation, testing, and project planning and management. See the [official UW Bothell course catalog](https://www.washington.edu/students/crscatb/css.html).
 
-### Google’s perspective
+</details>
+
+#### Google’s perspective
+
+<details>
+<summary>Maintaining software over time</summary>
 
 > “Software engineering is the set of policies, practices, and tools that are necessary to make that code useful for as long as it needs to be used and allowing collaboration across a team.”
 
 [Read *Software Engineering at Google* online](https://abseil.io/resources/swe-book/html/toc.html).
 
-### Gergely Orosz’s perspective
+</details>
+
+#### Gergely Orosz’s perspective
+
+<details>
+<summary>From problem discovery to delivery</summary>
 
 Gergely Orosz (a former software engineer and engineering manager at Microsoft and Uber, and author of our recommended reading, [*The Software Engineer’s Guidebook*](#textbooks-and-readings)) describes software engineering as a broader process than developing code. It starts with understanding the problem and gathering requirements, then continues through weighing approaches, building and shipping a solution, and maintaining and adapting it as needs change.
 
-### *The Mythical Man-Month* perspective
+</details>
+
+#### *The Mythical Man-Month* perspective
+
+<details>
+<summary>Essential and accidental complexity</summary>
 
 In [“The Tar Pit”](https://cs.brown.edu/courses/cs190/2008/documents/mmm/chapter1.pdf), the opening chapter of *The Mythical Man-Month*, Frederick Brooks asks what it takes to turn a program that works for its author into software that other people can use, maintain, and integrate into a larger system. A central part of software engineering is **understanding where complexity comes from and deciding how to manage it**.
 
 In his essay [“No Silver Bullet”](https://web.cse.msu.edu/~cse870/Materials/Brooks-NoSilverBullet.pdf), Brooks distinguishes between **essential complexity**, which comes from the problem itself, and **accidental complexity**, which comes from how we build the solution. Suppose you’re building a course registration system. AI can help you write the code for a waitlist. But who gets the next open seat when one student joined the list first and another needs the course to graduate? As an engineer, you need to uncover that conflict, work with the people responsible for the policy, and verify that the system applies it correctly.
 
-### Our perspective
+</details>
+
+#### Our perspective
+
+<details>
+<summary>Five questions to ask about a product</summary>
 
 The key word in software engineering is **engineering**. At its core, engineering is about solving problems. Writing code is one of the tools we use to solve them.
 
@@ -93,22 +140,9 @@ While software development asks **“How do we build it?”**, software engineer
 
 Learning to ask these questions and developing the **engineering judgment** to answer them is what this course is about.
 
-## Why learn software engineering?
+</details>
 
-AI can help turn an idea into a polished demo in hours. But what happens when real people start using it?
-
-> “In a world where code generation has become cheap, what has become hard is verification.”  
-> **Satya Nadella**, Microsoft CEO, on [“Software engineering after code becomes cheap”](https://www.youtube.com/watch?v=0NE89Nzfk20&t=770s), *The Pragmatic Engineer* podcast.
-
-As AI makes writing code increasingly accessible, your ability to identify the right problems, make sound engineering decisions, and evaluate the solutions AI produces becomes increasingly valuable. You are still responsible for what you deliver.
-
-In a typical programming assignment, someone has already defined the problem, written the requirements, set the deadline, and established the grading criteria. In the software industry, figuring out what the problem is, what the requirements should be, how long the work will take, and what success looks like may all be part of your job.
-
-As you progress in your career, the problems you’re given will become less defined, the decisions you make will affect more people, and your responsibilities will extend beyond your own code. Your ability to navigate uncertainty, make sound engineering decisions, and help others succeed will increasingly determine your opportunities for advancement.
-
-**The goal of this course is to give you a head start in developing those skills and that mindset before you enter the industry.**
-
-## What you’ll be able to do
+### What you’ll be able to do
 
 By the end of this course, you should be able to:
 
@@ -120,7 +154,7 @@ By the end of this course, you should be able to:
 - **Communicate engineering decisions.** Explain and defend your choices to technical and nontechnical audiences.
 - **Take ownership.** Identify risks, communicate problems, follow through on commitments, and take responsibility for the results of your work.
 
-## How this course is structured
+### How this course is structured
 
 Unlike a typical programming class, we’ll start by touching the hot stove, just a little. Many lessons in software engineering come from practice, often the hard way. Until we’ve felt the heat, it can be hard to care about why a particular practice matters. We’ll begin with an activity called the **“One-Day Startup Tour,”** which gives you a quick, concrete experience of the challenges involved in building software. Then we’ll bring in the skills, methods, and tools that help teams address those challenges.
 
@@ -135,7 +169,7 @@ As your responsibilities grow, so does the scope of the problems you’re expect
 
 You’ll experience this progression through lectures, hands-on exercises, homework, and the final team project. You’ll apply what you learn to real work, make decisions, and learn from the results. Our hope is that when these same problems show their dark side in your future work, you’ll have a moment of déjà vu and think, **“I got this. I’ve seen it.”**
 
-## What to expect in class
+### What to expect in class
 
 You’ll spend much of your class time building software and reviewing the decisions you made along the way. For most topics, we’ll follow this sequence.
 
@@ -146,9 +180,27 @@ You’ll spend much of your class time building software and reviewing the decis
 
 The hard truth is that most of us don’t really care about software engineering best practices until we’ve “touched the hot stove” ourselves. That’s why we’ll keep lectures short, give you a chance to feel the heat on a small project, then use the review session and optional readings to figure out what you’ll do differently next time.
 
-## Coursework
+## 3. Course schedule
 
-### Coursework distribution
+### Tentative schedule
+
+| Week | Dates | Topics | Exams and project dates |
+|---|---|---|---|
+| 1 | Jan 5, 7 | Course overview, One-Day Startup Tour, and process modeling | |
+| 2 | Jan 12, 14 | Programming setup, Git, GitHub, pull requests, and code review | |
+| 3 | Jan 19, 21 | User discovery, requirements, project management, and lifecycle models | |
+| 4 | Jan 26, 28 | Project management guest lecture, testing, and advanced testing | |
+| 5 | Feb 2, 4 | Advanced testing (cont.) and code quality | Midterm: Feb 4 |
+| 6 | Feb 9, 11 | UI/UX, designer guest lecture, and improv | |
+| 7 | Feb 16, 18 | Communication, presentation, guest lecture, and final-project kickoff | Final project kickoff: Feb 18 |
+| 8 | Feb 23, 25 | Security, performance, delivery, operations, and observability | |
+| 9 | Mar 2, 4 | Final-project work (cont.) | |
+| 10 | Mar 9, 11 | Course review | Final project presentations: Mar 11 |
+| Finals week | Mar 18 | | Final exam: Mar 18 |
+
+## 4. Coursework and grading
+
+### Grade distribution
 
 The following coursework weights are **provisional**.
 
@@ -178,6 +230,13 @@ Homework will provide practice with engineering topics such as code review, secu
 
 Quizzes account for a provisional **10%** of the course grade.
 
+### Midterm and final exams
+
+Both exams are **in person and closed book**.
+
+- **Midterm:** Thursday, February 4. One hour, covering material taught through the midterm.
+- **Final exam:** Thursday, March 18. Two hours, covering the entire quarter. The expected time is 8:00–10:00 p.m. Pacific, subject to confirmation.
+
 ### Final team project
 
 > **Think it. Build it. Ship it.**
@@ -186,12 +245,7 @@ The final team project is provisionally **20%** of the course grade. It begins o
 
 Project requirements, milestones, and grading criteria will be announced.
 
-### Exams and grading rubric
-
-Both exams are **in person and closed book**.
-
-- **Midterm:** Thursday, February 4. One hour, covering material taught through the midterm.
-- **Final exam:** Thursday, March 18. Two hours, covering the entire quarter. The expected time is 8:00–10:00 p.m. Pacific, subject to confirmation.
+### Grading rubric
 
 The provisional percentage-to-grade conversion is shown below. For example, 95% corresponds to 4.0 and 75% corresponds to 2.0.
 
@@ -203,23 +257,7 @@ UW Bothell uses numerical grades from 4.0 to 0.7, plus 0.0. See the [undergradua
 
 Additional exam rules and the final grading rubric will be announced.
 
-### Tentative schedule
-
-| Week | Dates | Topics | Exams and project dates |
-|---|---|---|---|
-| 1 | Jan 5, 7 | Course overview, One-Day Startup Tour, and process modeling | |
-| 2 | Jan 12, 14 | Programming setup, Git, GitHub, pull requests, and code review | |
-| 3 | Jan 19, 21 | User discovery, requirements, project management, and lifecycle models | |
-| 4 | Jan 26, 28 | Project management guest lecture, testing, and advanced testing | |
-| 5 | Feb 2, 4 | Advanced testing (cont.) and code quality | Midterm: Feb 4 |
-| 6 | Feb 9, 11 | UI/UX, designer guest lecture, and improv | |
-| 7 | Feb 16, 18 | Communication, presentation, guest lecture, and final-project kickoff | Final project kickoff: Feb 18 |
-| 8 | Feb 23, 25 | Security, performance, delivery, operations, and observability | |
-| 9 | Mar 2, 4 | Final-project work (cont.) | |
-| 10 | Mar 9, 11 | Course review | Final project presentations: Mar 11 |
-| Finals week | Mar 18 | | Final exam: Mar 18 |
-
-## Course materials and tools
+## 5. Course materials and tools
 
 ### Textbooks and readings
 
@@ -251,11 +289,7 @@ A computer and internet connection are needed. The course uses **Python, Java, G
 
 Specific software, account, and AWS cost requirements will be announced.
 
-## Course policies
-
-### Class communication
-
-<img width="50%" alt="Class communication guidance" src="https://github.com/user-attachments/assets/4f468e74-807d-4fbb-b2fe-1efaf254e706" />
+## 6. Course policies
 
 ### Attendance
 
@@ -286,7 +320,7 @@ Assignment-specific instructions, including those for the final team project, wi
 
 Questions, participation, and different perspectives are welcome. Please respect your classmates, use devices for class activities, avoid distracting others, and silence your phone. If you need to take a call, arrive late, or leave early, please do so quietly.
 
-## Accommodations and student support
+## 7. Accommodations and student support
 
 ### Disability accommodations
 
