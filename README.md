@@ -178,7 +178,11 @@ You’ll spend much of your class time building software solutions to real-world
 3. **Review.** We’ll hold a review session together. What did you expect? What actually happened? You’ll compare approaches with classmates and decide what you’d do differently next time.
 4. **Reading.** After the review, I’ll recommend optional readings so you can compare experienced engineers’ advice with what you just tried.
 
-The hard truth is that most of us don’t really care about software engineering best practices until we’ve “touched the hot stove” ourselves. That’s why we’ll keep lectures short, give you a chance to feel the heat on a small project, then use the review session and optional readings to figure out what you’ll do differently next time.
+The hard truth is that most of us don’t really care about software engineering best practices until we’ve “touched the hot stove” ourselves.
+
+Learning the tools is often the easy part. The real challenge in software engineering is developing the judgment to make decisions that serve a project well throughout its lifetime, often with incomplete information. That means understanding trade-offs, anticipating consequences, and knowing when to revisit decisions as the project evolves.
+
+That’s why we’ll keep lectures short, give you a chance to feel the heat on a small project, then use the review session and optional readings to figure out what you’ll do differently next time.
 
 ## 3. Course schedule
 
