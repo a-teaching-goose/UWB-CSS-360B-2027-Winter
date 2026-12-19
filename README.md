@@ -102,7 +102,7 @@ In his essay [“No Silver Bullet”](https://web.cse.msu.edu/~cse870/Materials/
 
 </details>
 
-#### Our perspective
+#### Our (This CSS360B) perspective
 
 <details>
 <summary>Five questions to ask about a product</summary>
