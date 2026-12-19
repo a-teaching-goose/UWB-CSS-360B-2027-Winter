@@ -2,9 +2,9 @@
 
 **University of Washington Bothell | Winter 2027 | 5 credits**
 
-What does it take to go from writing your first piece of code at a software company to leading a team that delivers a product?
+I’ve learned programming, data structures, and algorithms. But so has AI. So what makes me valuable as a software engineer?
 
-In this course, you’ll experience that journey through hands-on exercises, real-world engineering problems, and a team project. Along the way, you’ll encounter the kinds of decisions, mistakes, and responsibilities that shape a software engineer’s career.
+This course gives you a chance to experience the job before you get the job. You’ll learn to identify problems worth solving, manage complexity, collaborate with a team, and make decisions that shape a product throughout its lifetime. Along the way, you’ll build the skills, judgment, and confidence to **engineer software in a world where writing code is no longer enough.**
 
 > **This syllabus is a work in progress until our first lecture on January 5.** If you spot an issue or have a question or comment, please [email the teacher at pengdu@uw.edu](mailto:pengdu@uw.edu) or [join our class Discord](https://discord.gg/QjMmZ3W2R8) to discuss.
 
