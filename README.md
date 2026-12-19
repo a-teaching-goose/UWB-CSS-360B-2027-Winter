@@ -1,5 +1,7 @@
 # CSS 360 B: Software Engineering (Winter 2027)
 
+> **This syllabus is a work in progress until our first lecture on January 5.** If you spot an issue or have a question or comment, please [email the teacher at pengdu@uw.edu](mailto:pengdu@uw.edu) or [join our class Discord](https://discord.gg/QjMmZ3W2R8) to discuss.
+
 **University of Washington Bothell | Winter 2027 | 5 credits**
 
 ## AI can code. Now what?
@@ -7,8 +9,6 @@
 *“I’ve learned programming, data structures, and algorithms. But so has AI. So what makes my skills valuable in a world where AI can write code?”*
 
 Turns out, writing code is only part of the job. Someone still has to figure out what’s worth building, make sense of messy requirements, work through disagreements, and live with decisions made six months ago (possibly their own). You’ll practice all of that as you build the skills, judgment, and confidence to **engineer software in a world where writing code is no longer enough.**
-
-> **This syllabus is a work in progress until our first lecture on January 5.** If you spot an issue or have a question or comment, please [email the teacher at pengdu@uw.edu](mailto:pengdu@uw.edu) or [join our class Discord](https://discord.gg/QjMmZ3W2R8) to discuss.
 
 ## Quick reference
 
