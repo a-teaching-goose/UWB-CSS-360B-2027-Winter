@@ -6,7 +6,7 @@
 
 *“I’ve learned programming, data structures, and algorithms. But so has AI. So what makes my skills valuable in a world where AI can write code?”*
 
-Turns out, writing code is only part of the job. Someone still has to figure out what’s worth building, make sense of messy requirements, work through disagreements, and deal with the consequences of decisions made six months ago (possibly their own). That’s what we’ll practice in this course, so you can build the skills, judgment, and confidence to **engineer software in a world where writing code is no longer enough.**
+Turns out, writing code is only part of the job. Someone still has to figure out what’s worth building, make sense of messy requirements, work through disagreements, and live with decisions made six months ago (possibly their own). You’ll practice all of that as you build the skills, judgment, and confidence to **engineer software in a world where writing code is no longer enough.**
 
 > **This syllabus is a work in progress until our first lecture on January 5.** If you spot an issue or have a question or comment, please [email the teacher at pengdu@uw.edu](mailto:pengdu@uw.edu) or [join our class Discord](https://discord.gg/QjMmZ3W2R8) to discuss.
 
@@ -18,7 +18,7 @@ Turns out, writing code is only part of the job. Someone still has to figure out
 | --- | --- |
 | **[AI can code. Now what?](#ai-can-code-now-what)** | What makes my skills valuable when AI can write code? |
 | **[1. Course information](#1-course-information)** | [Instructor and contact information](#instructor-and-contact-information) · [Prerequisites](#prerequisites) · [Class communication](#class-communication) |
-| **[2. Course overview](#2-course-overview)** | [Why learn software engineering?](#why-learn-software-engineering) · [What is software engineering?](#what-is-software-engineering) ([UW Bothell](#uw-bothells-perspective), [Google](#googles-perspective), [Gergely Orosz](#gergely-oroszs-perspective), [*The Mythical Man-Month*](#the-mythical-man-month-perspective), [Our perspective](#our-this-css360b-perspective)) · [What you’ll be able to do](#what-youll-be-able-to-do) · [How this course is structured](#how-this-course-is-structured) · [What to expect in class](#what-to-expect-in-class) |
+| **[2. Course overview](#2-course-overview)** | [Why learn software engineering?](#why-learn-software-engineering) · [What is software engineering?](#what-is-software-engineering) ([UW Bothell](#uw-bothells-perspective), [Google](#googles-perspective), [Gergely Orosz](#gergely-oroszs-perspective), [*The Mythical Man-Month*](#the-mythical-man-month-perspective), [Our perspective](#our-perspective-at-css-360-b)) · [What you’ll be able to do](#what-youll-be-able-to-do) · [How this course is structured](#how-this-course-is-structured) · [What to expect in class](#what-to-expect-in-class) |
 | **[3. Course schedule](#3-course-schedule)** | [Tentative schedule](#tentative-schedule) |
 | **[4. Coursework and grading](#4-coursework-and-grading)** | [Grade distribution](#grade-distribution) · [Lectures](#lectures) · [Homework](#homework) · [Quizzes](#quizzes) · [Midterm and final exams](#midterm-and-final-exams) · [Final team project](#final-team-project) · [Grading rubric](#grading-rubric) |
 | **[5. Course materials and tools](#5-course-materials-and-tools)** | [Textbooks and readings](#textbooks-and-readings) · [Computer and development tools](#computer-and-development-tools) |
@@ -50,18 +50,16 @@ Complete **one** of the following: **CSS 133, CSS 143, CSE 143, CSS 162, or CSS 
 
 ### Why learn software engineering?
 
-AI can help turn an idea into a polished demo in hours. But what happens when real people start using it?
+In a typical programming assignment, someone has already defined the problem, written the requirements, set the deadline, and decided how to grade your work.
+
+In industry, figuring out all four might be your job.
 
 > “In a world where code generation has become cheap, what has become hard is verification.”  
 > **Satya Nadella**, Microsoft CEO, on [“Software engineering after code becomes cheap”](https://www.youtube.com/watch?v=0NE89Nzfk20&t=770s), *The Pragmatic Engineer* podcast.
 
-As AI makes writing code increasingly accessible, your ability to identify the right problems, make sound engineering decisions, and evaluate the solutions AI produces becomes increasingly valuable. You are still responsible for what you deliver.
+AI can help you build a solution faster. You’re still responsible for deciding whether you’re solving the right problem, whether the solution works, and whether your team can afford to maintain it.
 
-In a typical programming assignment, someone has already defined the problem, written the requirements, set the deadline, and established the grading criteria. In the software industry, figuring out what the problem is, what the requirements should be, how long the work will take, and what success looks like may all be part of your job.
-
-As you progress in your career, the problems you’re given will become less defined, the decisions you make will affect more people, and your responsibilities will extend beyond your own code. Your ability to navigate uncertainty, make sound engineering decisions, and help others succeed will increasingly determine your opportunities for advancement.
-
-**The goal of this course is to give you a head start in developing those skills and that mindset before you enter the industry.**
+**That’s where engineering judgment comes in.**
 
 ### What is software engineering?
 
@@ -90,7 +88,7 @@ CSS 360 surveys the processes, tools, and techniques used in software developmen
 <details>
 <summary>From problem discovery to delivery</summary>
 
-Gergely Orosz (a former software engineer and engineering manager at Microsoft and Uber, and author of our recommended reading, [*The Software Engineer’s Guidebook*](#textbooks-and-readings)) describes software engineering as a broader process than developing code. It starts with understanding the problem and gathering requirements, then continues through weighing approaches, building and shipping a solution, and maintaining and adapting it as needs change.
+For Gergely Orosz, author of [*The Software Engineer’s Guidebook*](#textbooks-and-readings), the work begins with understanding a problem and gathering requirements. It continues as teams weigh alternatives, ship a solution, and adapt it as needs change.
 
 </details>
 
@@ -99,22 +97,20 @@ Gergely Orosz (a former software engineer and engineering manager at Microsoft a
 <details>
 <summary>Essential and accidental complexity</summary>
 
-In [“The Tar Pit”](https://cs.brown.edu/courses/cs190/2008/documents/mmm/chapter1.pdf), the opening chapter of *The Mythical Man-Month*, Frederick Brooks asks what it takes to turn a program that works for its author into software that other people can use, maintain, and integrate into a larger system. A central part of software engineering is **understanding where complexity comes from and deciding how to manage it**.
+In [“The Tar Pit”](https://cs.brown.edu/courses/cs190/2008/documents/mmm/chapter1.pdf), the opening chapter of *The Mythical Man-Month*, Frederick Brooks asks what it takes to turn a program that works for its author into software that other people can use, maintain, and integrate into a larger system.
 
 In his essay [“No Silver Bullet”](https://web.cse.msu.edu/~cse870/Materials/Brooks-NoSilverBullet.pdf), Brooks distinguishes between **essential complexity**, which comes from the problem itself, and **accidental complexity**, which comes from how we build the solution. Suppose you’re building a course registration system. AI can help you write the code for a waitlist. But who gets the next open seat when one student joined the list first and another needs the course to graduate? As an engineer, you need to uncover that conflict, work with the people responsible for the policy, and verify that the system applies it correctly.
 
 </details>
 
-#### Our (This CSS360B) perspective
+#### Our perspective at CSS 360 B
 
 <details>
 <summary>Five questions to ask about a product</summary>
 
-The key word in software engineering is **engineering**. At its core, engineering is about solving problems. Writing code is one of the tools we use to solve them.
+“How do we build it?” is one question. Here are five more we’ll ask throughout the quarter.
 
-While software development asks **“How do we build it?”**, software engineering also asks questions like these:
-
-**Do we really need to build it? Are we building the right thing?**
+**Is this worth building?**
 
 - What problem are we solving, and for whom?
 - Can we solve it without writing new software?
@@ -141,8 +137,6 @@ While software development asks **“How do we build it?”**, software engineer
 - Has it made their lives any better?
 - How do we know?
 
-Learning to ask these questions and developing the **engineering judgment** to answer them is what this course is about.
-
 </details>
 
 ### What you’ll be able to do
@@ -159,33 +153,29 @@ By the end of this course, you should be able to:
 
 ### How this course is structured
 
-Unlike a typical programming class, we’ll start by first "touching the hot stove", just a little. Many lessons in software engineering come from practice, often the hard way. Until we’ve felt the heat, it can be hard to care about why a particular practice matters. We’ll begin with an activity called the **“One-Day Startup Tour,”** which gives you a quick, concrete experience of the challenges involved in building software. Then we’ll bring in the skills, methods, and tools that help teams address those challenges.
+The hard truth is that most of us don’t really care about software engineering best practices until we’ve “touched the hot stove” ourselves. That’s why we’ll start with the **One-Day Startup Tour**. You’ll tackle a customer’s problem on a tight deadline, then look back at the choices your team made.
 
-We’ll follow the growing responsibilities of a software developer, Software Engineer I, Software Engineer II, Senior Software Engineer, and Tech Lead. We’ll practice full-stack development throughout the quarter and explore software development from the perspectives of project managers and product managers.
+Over the quarter, we’ll trace how responsibilities change from Software Engineer I to Software Engineer II, Senior Software Engineer, and Tech Lead. You’ll practice full-stack development and consider how project managers and product managers approach the same problems.
 
-As your responsibilities grow, so does the scope of the problems you’re expected to solve.
+Here’s how the work changes as you take on more responsibility.
 
 - First, someone tells you what to build and how to build it.
 - Then, someone tells you what to build, and you figure out how.
 - Then, someone tells you the problem, and you figure out what to build.
 - Eventually, you’re expected to figure out which problems are worth solving in the first place.
 
-You’ll experience this progression through lectures, hands-on exercises, homework, and the final team project. You’ll apply what you learn to real work, make decisions, and learn from the results. Our hope is that when these same problems show their dark side in your future work, you’ll have a moment of déjà vu and think, **“I got this. I’ve seen it.”**
+You’ll follow this progression in class, in homework, and in your final team project. My hope is that when a familiar problem comes up on the job, you’ll think, **“I got this. I’ve seen it.”**
 
 ### What to expect in class
 
-You’ll spend much of your class time building software solutions to real-world problems and reviewing the decisions you make along the way. For most topics, we’ll follow this sequence.
+You’ll spend much of class building software solutions to real-world problems and reviewing your decisions. Most topics follow the same four steps.
 
-1. **Lecture.** We’ll start with a short lecture on the key ideas and techniques you’ll use in the project.
-2. **Project.** You’ll put those ideas to work on a small project, make trade-offs, and see what happens.
-3. **Review.** We’ll hold a review session together. What did you expect? What actually happened? You’ll compare approaches with classmates and decide what you’d do differently next time.
-4. **Reading.** After the review, I’ll recommend optional readings so you can compare experienced engineers’ advice with what you just tried.
+1. **Lecture.** I’ll introduce the ideas and techniques you’ll try that day.
+2. **Project.** You’ll apply them to a small project and make trade-offs along the way.
+3. **Review.** What surprised you? Compare approaches with classmates and decide what you’d do differently next time.
+4. **Reading.** I’ll suggest optional readings so you can compare experienced engineers’ advice with what you just tried.
 
-The hard truth is that most of us don’t really care about software engineering best practices until we’ve “touched the hot stove” ourselves.
-
-Learning the tools is often the easy part. The real challenge in software engineering is developing the judgment to make decisions that serve a project well throughout its lifetime, often with incomplete information. That means understanding trade-offs, anticipating consequences, and knowing when to revisit decisions as the project evolves.
-
-That’s why we’ll keep lectures short, give you a chance to feel the heat on a small project, then use the review session and optional readings to figure out what you’ll do differently next time.
+Learning the tools is often the easy part. The real challenge is deciding when and how to use them, understanding the trade-offs, and making decisions that serve a project throughout its lifetime, often with incomplete information.
 
 ## 3. Course schedule
 
@@ -221,17 +211,15 @@ The following coursework weights are **provisional**.
 | Class participation and small assignments | 5% |
 | **Total** | **100%** |
 
-Assignment policies will be announced.
+I’ll share assignment policies, project requirements, milestones, and grading criteria as the quarter progresses.
 
 ### Lectures
 
-Classes combine discussion and hands-on practice.
-
-I’ll make every effort to record each lecture on Zoom. Recordings are usually available within two hours after class ends, but I can’t guarantee that every lecture will be recorded or that recordings will be posted within that time.
+I’ll do my best to record each lecture on Zoom. Recordings are usually available within two hours after class, but I can’t guarantee a recording or a posting time.
 
 ### Homework
 
-Homework will provide practice with engineering topics such as code review, security, performance, UI/UX, and monitoring. Homework will use GitHub and Canvas, with submission instructions introduced in class. Late work is subject to a point penalty; the details will be announced.
+Homework covers topics such as code review, security, performance, UI/UX, and monitoring. We’ll use GitHub and Canvas, and I’ll explain how to submit your work in class. Late work carries a point penalty. Details will follow.
 
 ### Quizzes
 
@@ -248,9 +236,7 @@ Both exams are **in person and closed book**.
 
 > **Think it. Build it. Ship it.**
 
-The final team project is provisionally **20%** of the course grade. It begins on **February 18** and runs through presentations on **March 11**. Teams will bring together user discovery, design, implementation, testing, and delivery.
-
-Project requirements, milestones, and grading criteria will be announced.
+From the **February 18** kickoff to the **March 11** presentations, your team will bring together user discovery, design, implementation, testing, and delivery.
 
 ### Grading rubric
 
@@ -260,7 +246,7 @@ The provisional percentage-to-grade conversion is shown below. For example, 95% 
 
 UW Bothell uses numerical grades from 4.0 to 0.7, plus 0.0. See the [undergraduate grading scale](https://www.uwb.edu/catalog/grades) for the corresponding letter grades.
 
-**Possible exam adjustment:** If an exam is more difficult than intended, the instructor may adjust scores or grading thresholds after reviewing the results. Any adjustment and its method will be communicated; an adjustment is not guaranteed.
+**Possible exam adjustment.** If an exam proves harder than intended, I may adjust scores or grading thresholds after reviewing the results. I’ll explain any adjustment and how I calculated it.
 
 Additional exam rules and the final grading rubric will be announced.
 
@@ -268,16 +254,16 @@ Additional exam rules and the final grading rubric will be announced.
 
 ### Textbooks and readings
 
-**Main textbook (optional, strongly recommended):** Gergely Orosz, [*The Software Engineer’s Guidebook*](https://www.engguidebook.com/).
+**Main textbook (optional)** Gergely Orosz, [*The Software Engineer’s Guidebook*](https://www.engguidebook.com/).
 
-I strongly recommend reading or listening to the entire book. Starting a software career involves more than writing code: you need to help your team deliver, work well with others, and take ownership of your work. This book offers practical advice and ways of thinking you can use from the start. It can help you build habits that contribute to successful projects and prepare you to take on more responsibility and grow toward promotion. The book also follows a career progression similar to the one we use to structure this course, making it a useful companion throughout the quarter and beyond. Consider purchasing a copy you can return to as you gain experience. The book is optional, and purchasing it is not required.
+I strongly recommend reading or listening to the entire book. It follows a career progression similar to ours and offers practical advice on working with teammates, delivering software, and taking on greater responsibility. It’s also a book worth revisiting as your career progresses.
 
 You can check [UW Libraries](https://guides.lib.uw.edu/bothell/FAQ/ebooks) for online access to the [O’Reilly edition](https://www.oreilly.com/library/view/the-software-engineers/9789083381831/), or purchase the ebook from the [author](https://gergelyorosz.gumroad.com/l/engguidebook). The audiobook is also available on [Spotify](https://open.spotify.com/show/3fZG88euBSGgWx9bpsnwJG); availability and listening allowances depend on your plan and location.
 
 **Conversations with Gergely Orosz:**
 
-- [Gergely Orosz reflects on *The Software Engineer’s Guidebook*](https://podwise.ai/episodes/4193028), *Book Overflow*. Orosz discusses the book.
-- [Growing as a software engineer](https://podcasts.apple.com/il/podcast/growing-as-a-software-engineer-interview/id341623264?i=1000501135885), *The Changelog*. Orosz talks about his engineering journey and career growth.
+- [Gergely Orosz reflects on *The Software Engineer’s Guidebook*](https://podwise.ai/episodes/4193028), *Book Overflow*.
+- [Growing as a software engineer](https://podcasts.apple.com/il/podcast/growing-as-a-software-engineer-interview/id341623264?i=1000501135885), *The Changelog*.
 - [Software engineering after code becomes cheap](https://www.youtube.com/watch?v=0NE89Nzfk20), *The Pragmatic Engineer*. Orosz interviews Satya Nadella about AI, verification, and the changing work of software engineers.
 
 **Optional readings:**
@@ -292,9 +278,9 @@ You can check [UW Libraries](https://guides.lib.uw.edu/bothell/FAQ/ebooks) for o
 
 ### Computer and development tools
 
-A computer and internet connection are needed. The course uses **Python, Java, Git, GitHub, and AWS**. Development environment setup will be introduced in Week 2.
+You’ll need a computer and an internet connection. We’ll use **Python, Java, Git, GitHub, and AWS** and set up your development environment in Week 2.
 
-Specific software, account, and AWS cost requirements will be announced.
+I’ll share details about required software, accounts, and AWS costs.
 
 ## 6. Course policies
 
@@ -306,7 +292,7 @@ Class attendance is not mandatory, but it is strongly recommended. You are respo
 
 **No one likes AI slop.**
 
-AI tools can help with exploring ideas, clarifying concepts, practicing, and debugging. Effective use requires judgment and responsibility for the resulting work.
+AI tools can help you explore ideas, clarify concepts, practice, and debug.
 
 - Review, understand, and verify what you submit. You are responsible for your work, including anything produced with AI.
 - Be transparent about AI assistance. Include a brief note describing how you used it.
