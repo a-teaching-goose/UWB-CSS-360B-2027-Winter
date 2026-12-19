@@ -4,7 +4,7 @@
 
 ## AI can code. Now what?
 
-*“I’ve learned programming, data structures, and algorithms. But so has AI. So what makes me valuable as a software engineer?”*
+*“I’ve learned programming, data structures, and algorithms. But so has AI. So what makes my skills valuable in a world where AI can write code?”*
 
 Turns out, writing code is only part of the job. Someone still has to figure out what’s worth building, make sense of messy requirements, work through disagreements, and deal with the consequences of decisions made six months ago (possibly their own). That’s what we’ll practice in this course, so you can build the skills, judgment, and confidence to **engineer software in a world where writing code is no longer enough.**
 
@@ -16,7 +16,7 @@ Turns out, writing code is only part of the job. Someone still has to figure out
 
 | Section | Jump to |
 | --- | --- |
-| **[AI can code. Now what?](#ai-can-code-now-what)** | What makes a software engineer valuable? |
+| **[AI can code. Now what?](#ai-can-code-now-what)** | What makes my skills valuable when AI can write code? |
 | **[1. Course information](#1-course-information)** | [Instructor and contact information](#instructor-and-contact-information) · [Prerequisites](#prerequisites) · [Class communication](#class-communication) |
 | **[2. Course overview](#2-course-overview)** | [Why learn software engineering?](#why-learn-software-engineering) · [What is software engineering?](#what-is-software-engineering) ([UW Bothell](#uw-bothells-perspective), [Google](#googles-perspective), [Gergely Orosz](#gergely-oroszs-perspective), [*The Mythical Man-Month*](#the-mythical-man-month-perspective), [Our perspective](#our-this-css360b-perspective)) · [What you’ll be able to do](#what-youll-be-able-to-do) · [How this course is structured](#how-this-course-is-structured) · [What to expect in class](#what-to-expect-in-class) |
 | **[3. Course schedule](#3-course-schedule)** | [Tentative schedule](#tentative-schedule) |
