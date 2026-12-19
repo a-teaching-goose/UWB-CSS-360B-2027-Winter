@@ -97,9 +97,9 @@ For Gergely Orosz, author of [*The Software Engineer’s Guidebook*](#textbooks-
 <details>
 <summary>Essential and accidental complexity</summary>
 
-In [“The Tar Pit”](https://cs.brown.edu/courses/cs190/2008/documents/mmm/chapter1.pdf), the opening chapter of *The Mythical Man-Month*, Frederick Brooks asks what it takes to turn a program that works for its author into software that other people can use, maintain, and integrate into a larger system.
+In [“The Tar Pit”](https://www.oreilly.com/library/view/mythical-man-month-the/0201835959/ch01.xhtml), the opening chapter of *The Mythical Man-Month*, Frederick Brooks asks what it takes to turn a program that works for its author into software that other people can use, maintain, and integrate into a larger system. If O’Reilly asks you to sign in, try [Brown’s chapter PDF](https://cs.brown.edu/courses/cs190/2008/documents/mmm/chapter1.pdf).
 
-In his essay [“No Silver Bullet”](https://web.cse.msu.edu/~cse870/Materials/Brooks-NoSilverBullet.pdf), Brooks distinguishes between **essential complexity**, which comes from the problem itself, and **accidental complexity**, which comes from how we build the solution. Suppose you’re building a course registration system. AI can help you write the code for a waitlist. But who gets the next open seat when one student joined the list first and another needs the course to graduate? As an engineer, you need to uncover that conflict, work with the people responsible for the policy, and verify that the system applies it correctly.
+In his essay [“No Silver Bullet”](https://courses.cs.duke.edu/compsci408s/spring13/readings/no_silver_bullet.pdf), Brooks distinguishes between **essential complexity**, which comes from the problem itself, and **accidental complexity**, which comes from how we build the solution. Suppose you’re building a course registration system. AI can help you write the code for a waitlist. But who gets the next open seat when one student joined the list first and another needs the course to graduate? As an engineer, you need to uncover that conflict, work with the people responsible for the policy, and verify that the system applies it correctly.
 
 </details>
 
@@ -262,7 +262,7 @@ You can check [UW Libraries](https://guides.lib.uw.edu/bothell/FAQ/ebooks) for o
 
 **Conversations with Gergely Orosz:**
 
-- [Gergely Orosz reflects on *The Software Engineer’s Guidebook*](https://podwise.ai/episodes/4193028), *Book Overflow*.
+- [Gergely Orosz reflects on *The Software Engineer’s Guidebook*](https://www.youtube.com/watch?v=U3VM_0YcSL4), *Book Overflow* on YouTube.
 - [Growing as a software engineer](https://podcasts.apple.com/il/podcast/growing-as-a-software-engineer-interview/id341623264?i=1000501135885), *The Changelog*.
 - [Software engineering after code becomes cheap](https://www.youtube.com/watch?v=0NE89Nzfk20), *The Pragmatic Engineer*. Orosz interviews Satya Nadella about AI, verification, and the changing work of software engineers.
 
