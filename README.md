@@ -21,8 +21,6 @@ Charles Dickens<br>
 <em>A Tale of Two Cities</em> (1859)
 </p>
 
-<br>
-
 ---
 
 ## AI can code. Now what?
