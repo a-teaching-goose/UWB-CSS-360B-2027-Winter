@@ -238,7 +238,7 @@ I’ll do my best to record each lecture on Zoom. Recordings are usually availab
 
 ### Assignments
 
-Assignments cover topics such as code review, security, performance, UI/UX, and monitoring. We’ll use GitHub and Canvas, and I’ll explain how to submit your work in class. Late work carries a point penalty. Details will follow.
+Assignments cover topics such as code review, security, performance, UI/UX, and monitoring. You’ll find instructions and rubrics in the [private assignments repository](https://github.com/a-teaching-goose/UWB-CSS-360B-2027-Winter-Assignments). Sign in with the GitHub account you use for class. Check Canvas for deadlines and submission details. Late work carries a point penalty. Details will follow.
 
 ### Quizzes
 
