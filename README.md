@@ -40,7 +40,7 @@ Turns out, writing code is only part of the job. Someone still has to figure out
 | **[2. Course overview](#2-course-overview)** | [Why learn software engineering?](#why-learn-software-engineering) · [What is software engineering?](#what-is-software-engineering) ([UW Bothell](#uw-bothells-perspective), [Google](#googles-perspective), [Gergely Orosz](#gergely-oroszs-perspective), [*The Mythical Man-Month*](#the-mythical-man-month-perspective), [Our perspective](#our-perspective-at-css-360-b)) · [Course learning objectives](#course-learning-objectives) · [How this course is structured](#how-this-course-is-structured) · [What to expect in class](#what-to-expect-in-class) |
 | **[3. Course schedule](#3-course-schedule)** | [Tentative schedule](#tentative-schedule) |
 | **[4. Coursework and grading](#4-coursework-and-grading)** | [Grade distribution](#grade-distribution) · [Lectures](#lectures) · [Assignments](#assignments) · [Quizzes](#quizzes) · [Midterm and final exams](#midterm-and-final-exams) · [Final team project](#final-team-project) · [Grading rubric](#grading-rubric) |
-| **[5. Course materials and tools](#5-course-materials-and-tools)** | [Textbooks and readings](#textbooks-and-readings) · [Computer and development tools](#computer-and-development-tools) |
+| **[5. Course materials and tools](#5-course-materials-and-tools)** | [Textbooks and readings](#textbooks-and-readings) · [Computer and development tools](#computer-and-development-tools) · [Recommended development environments](#recommended-development-environments) |
 | **[6. Course policies](#6-course-policies)** | [Attendance](#attendance) · [Responsible use of AI tools](#responsible-use-of-ai-tools) · [Academic integrity and collaboration](#academic-integrity-and-collaboration) · [Classroom conduct](#classroom-conduct) |
 | **[7. Accommodations and student support](#7-accommodations-and-student-support)** | [Disability accommodations](#disability-accommodations) · [Religious accommodations](#religious-accommodations) · [Weather and emergency preparedness](#weather-and-emergency-preparedness) · [Student support](#student-support) |
 
@@ -300,6 +300,13 @@ You can check [UW Libraries](https://guides.lib.uw.edu/bothell/FAQ/ebooks) for o
 You’ll need a computer and an internet connection. We’ll use **Python, Java, Git, GitHub, and AWS** and set up your development environment in Week 2.
 
 I’ll share details about required software, accounts, and AWS costs.
+
+#### Recommended development environments
+
+These tools are free to use on **macOS and Windows**. If you already have a setup you like, feel free to use it.
+
+- I recommend using **Java** in [IntelliJ IDEA](https://www.jetbrains.com/idea/download/) with JDK 21 for the One-Week Startup database. The free Community Edition features are now part of the standard download.
+- For **Python**, I use [PyCharm](https://www.jetbrains.com/pycharm/download/) in class. You can keep using its core features for free after the Pro trial ends. If you prefer [VS Code](https://code.visualstudio.com/download), follow [Microsoft’s Python setup guide](https://code.visualstudio.com/docs/python/python-tutorial) to install Python and the Python extension.
 
 ## 6. Course policies
 
