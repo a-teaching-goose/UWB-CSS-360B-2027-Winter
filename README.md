@@ -170,7 +170,7 @@ By the end of this course, you should be able to:
 - **Communicate engineering decisions.** Explain and defend your choices to technical and nontechnical audiences.
 - **Take ownership.** Identify risks, communicate problems, follow through on commitments, and take responsibility for the results of your work.
 
-> **Possible side effects**
+> **Possible side effects of taking CSS 360**
 >
 > - You can no longer use an app or website without mentally reviewing what works, what doesn’t, and what you would have done differently.
 > - You submit a form, get “Invalid input,” and immediately take it personally. *Which input? You clearly know. Tell me.*
