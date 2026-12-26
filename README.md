@@ -172,15 +172,12 @@ By the end of this course, you should be able to:
 
 > **Possible side effects**
 >
-> You open an app to order pizza and suddenly have a few questions.
->
-> - Why does one menu need three different fonts?
-> - Who can read that tiny gray text on a white background?
-> - Why is “Remove” right next to “Add extra cheese”?
-> - Why did the whole page shift just as I tapped “Place order”?
-> - The app froze. If I tap again, will I get charged twice?
->
-> Meanwhile, your friends have just one question. “Did you order the pizza?”
+> - You start noticing font sizes, color contrast, uneven spacing, and buttons that are three pixels out of place.
+> - You enter February 29 into every date picker you meet, just to see what happens.
+> - You start timing slow apps. Sometimes you open the developer tools halfway through ordering lunch.
+> - You hear “It’s a tiny change” and immediately wonder how many other things might break.
+> - You catch yourself asking what problem a feature solves before volunteering to build it.
+> - You read a piece of code, wonder who on earth wrote it, and check the Git history. It was you.
 
 ### How this course is structured
 
