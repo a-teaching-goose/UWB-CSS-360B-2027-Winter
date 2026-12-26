@@ -170,6 +170,14 @@ By the end of this course, you should be able to:
 - **Communicate engineering decisions.** Explain and defend your choices to technical and nontechnical audiences.
 - **Take ownership.** Identify risks, communicate problems, follow through on commitments, and take responsibility for the results of your work.
 
+> **Possible side effect**
+>
+> You may never look at software the same way again. You open an app to order pizza. Suddenly you’re noticing the three different fonts, the tiny gray text on a white background, and the way the whole page shifts just as you tap “Place order.”
+>
+> Then the app freezes. You catch yourself wondering, “If I tap it again, will I get charged twice?”
+>
+> Your friends are wondering whether you’ve ordered the pizza yet.
+
 ### How this course is structured
 
 The hard truth is that most of us don’t really care about software engineering best practices until we’ve “touched the hot stove” ourselves. That’s why we’ll start with the **One-Week Startup Tour**. You’ll tackle a customer’s problem on a tight deadline, then look back at the choices your team made.
