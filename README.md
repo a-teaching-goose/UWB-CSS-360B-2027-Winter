@@ -172,12 +172,17 @@ By the end of this course, you should be able to:
 
 > **Possible side effects**
 >
-> - You start noticing font sizes, color contrast, uneven spacing, and buttons that are three pixels out of place.
+> - You can no longer use an app or website without mentally reviewing what works, what doesn’t, and what you would have done differently.
+> - You submit a form, get “Invalid input,” and immediately take it personally. *Which input? You clearly know. Tell me.*
+> - You become surprisingly opinionated about font sizes, color contrast, spacing, and layout. That button is three pixels too far to the left.
+> - You encounter a terrible UI on Amazon or Facebook and wonder how a company with thousands of engineers managed to ship this.
+> - You start suspecting you’re in the losing group of somebody’s A/B test.
 > - You enter February 29 into every date picker you meet, just to see what happens.
 > - You start timing slow apps. Sometimes you open the developer tools halfway through ordering lunch.
 > - You hear “It’s a tiny change” and immediately wonder how many other things might break.
 > - You catch yourself asking what problem a feature solves before volunteering to build it.
 > - You read a piece of code, wonder who on earth wrote it, and check the Git history. It was you.
+> - You develop a newfound appreciation for software that quietly does exactly what you expect it to do.
 
 ### How this course is structured
 
