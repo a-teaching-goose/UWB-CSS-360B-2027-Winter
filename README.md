@@ -170,13 +170,17 @@ By the end of this course, you should be able to:
 - **Communicate engineering decisions.** Explain and defend your choices to technical and nontechnical audiences.
 - **Take ownership.** Identify risks, communicate problems, follow through on commitments, and take responsibility for the results of your work.
 
-> **Possible side effect**
+> **Possible side effects**
 >
-> You may never look at software the same way again. You open an app to order pizza. Suddenly you’re noticing the three different fonts, the tiny gray text on a white background, and the way the whole page shifts just as you tap “Place order.”
+> You open an app to order pizza and suddenly have a few questions.
 >
-> Then the app freezes. You catch yourself wondering, “If I tap it again, will I get charged twice?”
+> - Why does one menu need three different fonts?
+> - Who can read that tiny gray text on a white background?
+> - Why is “Remove” right next to “Add extra cheese”?
+> - Why did the whole page shift just as I tapped “Place order”?
+> - The app froze. If I tap again, will I get charged twice?
 >
-> Your friends are wondering whether you’ve ordered the pizza yet.
+> Meanwhile, your friends have just one question. “Did you order the pizza?”
 
 ### How this course is structured
 
