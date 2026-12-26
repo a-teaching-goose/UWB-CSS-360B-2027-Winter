@@ -183,6 +183,7 @@ By the end of this course, you should be able to:
 > - You catch yourself asking what problem a feature solves before volunteering to build it.
 > - You read a piece of code, wonder who on earth wrote it, and check the Git history. It was you.
 > - You develop a newfound appreciation for software that quietly does exactly what you expect it to do.
+> - You get to the end of this list and think, “How could I make this easier to read?”
 
 ### How this course is structured
 
