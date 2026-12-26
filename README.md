@@ -172,7 +172,7 @@ By the end of this course, you should be able to:
 
 ### How this course is structured
 
-The hard truth is that most of us don’t really care about software engineering best practices until we’ve “touched the hot stove” ourselves. That’s why we’ll start with the **One-Day Startup Tour**. You’ll tackle a customer’s problem on a tight deadline, then look back at the choices your team made.
+The hard truth is that most of us don’t really care about software engineering best practices until we’ve “touched the hot stove” ourselves. That’s why we’ll start with the **One-Week Startup Tour**. You’ll tackle a customer’s problem on a tight deadline, then look back at the choices your team made.
 
 Over the quarter, we’ll trace how responsibilities change from Software Engineer I to Software Engineer II, Senior Software Engineer, and Tech Lead. You’ll practice full-stack development and consider how project managers and product managers approach the same problems.
 
@@ -202,7 +202,7 @@ Learning the tools is often the easy part. The real challenge is deciding when a
 
 | Week | Dates | Topics | Exams and project dates |
 |---|---|---|---|
-| 1 | Jan 5, 7 | Course overview, One-Day Startup Tour, and process modeling | |
+| 1 | Jan 5, 7 | Course overview, One-Week Startup Tour, and process modeling | |
 | 2 | Jan 12, 14 | Programming setup, Git, GitHub, pull requests, and code review | |
 | 3 | Jan 19, 21 | User discovery, requirements, project management, and lifecycle models | |
 | 4 | Jan 26, 28 | Project management guest lecture, testing, and advanced testing | |
