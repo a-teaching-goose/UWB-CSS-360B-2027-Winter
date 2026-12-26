@@ -39,7 +39,7 @@ Turns out, writing code is only part of the job. Someone still has to figure out
 | **[1. Course information](#1-course-information)** | [Instructor and contact information](#instructor-and-contact-information) · [Prerequisites](#prerequisites) · [Class communication](#class-communication) |
 | **[2. Course overview](#2-course-overview)** | [Why learn software engineering?](#why-learn-software-engineering) · [What is software engineering?](#what-is-software-engineering) ([UW Bothell](#uw-bothells-perspective), [Google](#googles-perspective), [Gergely Orosz](#gergely-oroszs-perspective), [*The Mythical Man-Month*](#the-mythical-man-month-perspective), [Our perspective](#our-perspective-at-css-360-b)) · [Course learning objectives](#course-learning-objectives) · [How this course is structured](#how-this-course-is-structured) · [What to expect in class](#what-to-expect-in-class) |
 | **[3. Course schedule](#3-course-schedule)** | [Tentative schedule](#tentative-schedule) |
-| **[4. Coursework and grading](#4-coursework-and-grading)** | [Grade distribution](#grade-distribution) · [Lectures](#lectures) · [Homework](#homework) · [Quizzes](#quizzes) · [Midterm and final exams](#midterm-and-final-exams) · [Final team project](#final-team-project) · [Grading rubric](#grading-rubric) |
+| **[4. Coursework and grading](#4-coursework-and-grading)** | [Grade distribution](#grade-distribution) · [Lectures](#lectures) · [Assignments](#assignments) · [Quizzes](#quizzes) · [Midterm and final exams](#midterm-and-final-exams) · [Final team project](#final-team-project) · [Grading rubric](#grading-rubric) |
 | **[5. Course materials and tools](#5-course-materials-and-tools)** | [Textbooks and readings](#textbooks-and-readings) · [Computer and development tools](#computer-and-development-tools) |
 | **[6. Course policies](#6-course-policies)** | [Attendance](#attendance) · [Responsible use of AI tools](#responsible-use-of-ai-tools) · [Academic integrity and collaboration](#academic-integrity-and-collaboration) · [Classroom conduct](#classroom-conduct) |
 | **[7. Accommodations and student support](#7-accommodations-and-student-support)** | [Disability accommodations](#disability-accommodations) · [Religious accommodations](#religious-accommodations) · [Weather and emergency preparedness](#weather-and-emergency-preparedness) · [Student support](#student-support) |
@@ -183,7 +183,7 @@ Here’s how the work changes as you take on more responsibility.
 - Then, someone tells you the problem, and you figure out what to build.
 - Eventually, you’re expected to figure out which problems are worth solving in the first place.
 
-You’ll follow this progression in class, in homework, and in your final team project. My hope is that when a familiar problem comes up on the job, you’ll think, **“I got this. I’ve seen it.”**
+You’ll follow this progression in class, on assignments, and in your final team project. My hope is that when a familiar problem comes up on the job, you’ll think, **“I got this. I’ve seen it.”**
 
 ### What to expect in class
 
@@ -222,7 +222,7 @@ The following coursework weights are **provisional**.
 
 | Coursework | Grading percentage |
 |---|---:|
-| Homework | 30% |
+| Assignments | 30% |
 | Final team project | 20% |
 | Final exam | 20% |
 | Midterm exam | 15% |
@@ -236,9 +236,9 @@ I’ll share assignment policies, project requirements, milestones, and grading 
 
 I’ll do my best to record each lecture on Zoom. Recordings are usually available within two hours after class, but I can’t guarantee a recording or a posting time.
 
-### Homework
+### Assignments
 
-Homework covers topics such as code review, security, performance, UI/UX, and monitoring. We’ll use GitHub and Canvas, and I’ll explain how to submit your work in class. Late work carries a point penalty. Details will follow.
+Assignments cover topics such as code review, security, performance, UI/UX, and monitoring. We’ll use GitHub and Canvas, and I’ll explain how to submit your work in class. Late work carries a point penalty. Details will follow.
 
 ### Quizzes
 
@@ -315,7 +315,7 @@ AI tools can help you explore ideas, clarify concepts, practice, and debug.
 
 - Review, understand, and verify what you submit. You are responsible for your work, including anything produced with AI.
 - Be transparent about AI assistance. Include a brief note describing how you used it.
-- You may use AI to help with homework unless an assignment says otherwise.
+- You may use AI to help with assignments unless the instructions say otherwise.
 - Do not use AI on quizzes, exams, or other assessments that prohibit it.
 - If you are unsure how to use a tool or interpret its output, ask for help in class or during office hours.
 
