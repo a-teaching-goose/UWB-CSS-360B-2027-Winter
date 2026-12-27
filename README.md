@@ -192,7 +192,7 @@ You’ll spend most of class building software solutions and reviewing your deci
 
 | Week | Dates | Topics | Exams and project dates |
 |---|---|---|---|
-| 1 | Jan 5, 7 | Course overview, One-Week Startup Tour, Java and Git setup, process modeling | |
+| 1 | [Jan 5](https://github.com/a-teaching-goose/UWB-CSS-360B-2027-Winter-Coursework/tree/main/lectures/week-01/01-introduction), Jan 7 | Course overview, One-Week Startup Tour, Java and Git setup, process modeling | |
 | 2 | Jan 12, 14 | Development environment setup, Git, GitHub, pull requests, and code review | |
 | 3 | Jan 19, 21 | User discovery, requirements, project management, and lifecycle models | |
 | 4 | Jan 26, 28 | Project management guest lecture, testing, and advanced testing | |
@@ -228,7 +228,7 @@ I’ll try to record each lecture on Zoom. Recordings usually appear within two 
 
 You’ll work on code review, security, performance, UI/UX, and monitoring.
 
-- **GitHub** · Sign in with your class account for [instructions and rubrics](https://github.com/a-teaching-goose/UWB-CSS-360B-2027-Winter-Assignments).
+- **GitHub** · Sign in with your class account for [lecture notes and assignments](https://github.com/a-teaching-goose/UWB-CSS-360B-2027-Winter-Coursework).
 - **[Canvas](https://canvas.uw.edu/courses/1964354/assignments)** · Check deadlines and submission instructions.
 - **Late work** · A point penalty applies. I’ll share details as the quarter progresses.
 
@@ -292,7 +292,7 @@ UW Bothell uses numerical grades from 4.0 to 0.7, plus 0.0. See the [undergradua
 
 ### Computer and development tools
 
-You’ll need a computer with internet access. We’ll start [Java and Git setup in Week 1](https://github.com/a-teaching-goose/UWB-CSS-360B-2027-Winter-Assignments/blob/main/one-week-startup/milestone-1-2027-01-07.md) and continue setup in Week 2. We’ll also use GitHub, Python, and AWS. I’ll share software and account requirements and details about AWS costs.
+You’ll need a computer with internet access. We’ll start [Java and Git setup in Week 1](https://github.com/a-teaching-goose/UWB-CSS-360B-2027-Winter-Coursework/blob/main/assignments/one-week-startup/milestone-1-2027-01-07.md) and continue setup in Week 2. We’ll also use GitHub, Python, and AWS. I’ll share software and account requirements and details about AWS costs.
 
 #### Recommended development environments
 
