@@ -1,6 +1,7 @@
 # CSS 360 B: Software Engineering (Winter 2027)
-**University of Washington Bothell | Winter 2027 | 5 credits**
-> **This syllabus is a work in progress until our first lecture on January 5.** If you spot an issue or have a question or comment, please [email the teacher at pengdu@uw.edu](mailto:pengdu@uw.edu) or [join our class Discord](https://discord.gg/QjMmZ3W2R8) to discuss.
+**University of Washington Bothell · 5 credits**
+
+> **This syllabus is a work in progress until our first lecture on January 5.** Questions or corrections? [Email me](mailto:pengdu@uw.edu) or [join the class Discord](https://discord.gg/QjMmZ3W2R8).
 
 ---
 
@@ -27,22 +28,24 @@ Charles Dickens<br>
 
 *“I’ve learned programming, data structures, and algorithms. But so has AI. So what makes my skills valuable in a world where AI can write code?”*
 
-Turns out, writing code is only part of the job. Someone still has to figure out what’s worth building, make sense of messy requirements, work through disagreements, and live with decisions made six months ago (possibly their own). You’ll practice all of that as you build the skills, judgment, and confidence to **engineer software in a world where writing code is no longer enough.**
+You’ll practice deciding what’s worth building, making sense of messy requirements, and working through disagreements. You’ll also live with decisions made months ago (possibly your own). That’s how you’ll build the judgment and confidence to **engineer software in a world where writing code is no longer enough.**
 
 ## Quick reference
 
-**[Weekly schedule](#tentative-schedule)** · **[Midterm on February 4 and final on March 18](#midterm-and-final-exams)** (final time subject to confirmation) · **[Grade distribution](#grade-distribution)**
+**[Weekly schedule](#tentative-schedule)** · **[Assignments](#assignments)** · **[Grades](#grade-distribution)** · **[AI policy](#responsible-use-of-ai-tools)**
+
+**[Midterm · Feb 4](#midterm-and-final-exams)** · **[Final · Mar 18](#midterm-and-final-exams)** (final time subject to confirmation)
 
 | Section | Jump to |
 | --- | --- |
-| **[AI can code. Now what?](#ai-can-code-now-what)** | What makes my skills valuable when AI can write code? |
-| **[1. Course information](#1-course-information)** | [Instructor and contact information](#instructor-and-contact-information) · [Prerequisites](#prerequisites) · [Class communication](#class-communication) |
-| **[2. Course overview](#2-course-overview)** | [Why learn software engineering?](#why-learn-software-engineering) · [What is software engineering?](#what-is-software-engineering) ([UW Bothell](#uw-bothells-perspective), [Google](#googles-perspective), [Gergely Orosz](#gergely-oroszs-perspective), [*The Mythical Man-Month*](#the-mythical-man-month-perspective), [Our perspective](#our-perspective-at-css-360-b)) · [Course learning objectives](#course-learning-objectives) · [How this course is structured](#how-this-course-is-structured) · [What to expect in class](#what-to-expect-in-class) |
-| **[3. Course schedule](#3-course-schedule)** | [Tentative schedule](#tentative-schedule) |
-| **[4. Coursework and grading](#4-coursework-and-grading)** | [Grade distribution](#grade-distribution) · [Lectures](#lectures) · [Assignments](#assignments) · [Quizzes](#quizzes) · [Midterm and final exams](#midterm-and-final-exams) · [Final team project](#final-team-project) · [Grading rubric](#grading-rubric) |
-| **[5. Course materials and tools](#5-course-materials-and-tools)** | [Textbooks and readings](#textbooks-and-readings) · [Computer and development tools](#computer-and-development-tools) · [Recommended development environments](#recommended-development-environments) |
-| **[6. Course policies](#6-course-policies)** | [Attendance](#attendance) · [Responsible use of AI tools](#responsible-use-of-ai-tools) · [Academic integrity and collaboration](#academic-integrity-and-collaboration) · [Classroom conduct](#classroom-conduct) |
-| **[7. Accommodations and student support](#7-accommodations-and-student-support)** | [Disability accommodations](#disability-accommodations) · [Religious accommodations](#religious-accommodations) · [Weather and emergency preparedness](#weather-and-emergency-preparedness) · [Student support](#student-support) |
+| [AI can code. Now what?](#ai-can-code-now-what) | What you bring to the job |
+| [1. Course information](#1-course-information) | [Class and office hours](#instructor-and-contact-information) · [Prerequisites](#prerequisites) · [Communication](#class-communication) |
+| [2. Course overview](#2-course-overview) | [Why study it?](#why-learn-software-engineering) · [Five perspectives](#what-is-software-engineering) · [Learning objectives](#course-learning-objectives) · [Course structure](#how-this-course-is-structured) · [In class](#what-to-expect-in-class) |
+| [3. Course schedule](#3-course-schedule) | [Weekly topics and key dates](#tentative-schedule) |
+| [4. Coursework and grading](#4-coursework-and-grading) | [Weights](#grade-distribution) · [Recordings](#lectures) · [Assignments](#assignments) · [Quizzes](#quizzes) · [Exams](#midterm-and-final-exams) · [Team project](#final-team-project) · [Grading rubric](#grading-rubric) |
+| [5. Course materials and tools](#5-course-materials-and-tools) | [Readings](#textbooks-and-readings) · [Tools](#computer-and-development-tools) · [Recommended setup](#recommended-development-environments) |
+| [6. Course policies](#6-course-policies) | [Attendance](#attendance) · [AI](#responsible-use-of-ai-tools) · [Collaboration and integrity](#academic-integrity-and-collaboration) · [Conduct](#classroom-conduct) |
+| [7. Accommodations and student support](#7-accommodations-and-student-support) | [Disability accommodations](#disability-accommodations) · [Religious accommodations](#religious-accommodations) · [Weather and emergencies](#weather-and-emergency-preparedness) · [Support](#student-support) |
 
 ## 1. Course information
 
@@ -53,13 +56,15 @@ Turns out, writing code is only part of the job. Someone still has to figure out
 | **Class** | Tuesdays and Thursdays, 8:00–10:00 p.m. Pacific |
 | **Location** | UW2 221 |
 | **Instructor** | Peng Du ([LinkedIn](https://www.linkedin.com/in/peng-du-ph-d-14b0a11b), [Rate My Professor](https://www.ratemyprofessors.com/professor/2704152)) |
-| **Email** | pengdu@uw.edu |
+| **Email** | [pengdu@uw.edu](mailto:pengdu@uw.edu) |
 | **Discord** | [Join the CSS 360 B Discord server](https://discord.gg/QjMmZ3W2R8) |
-| **Office hours** | Tuesdays and Thursdays, 7:15–8:00 p.m. Pacific, before class. Location near UW2 221 to be determined. |
+| **Office hours** | Tuesdays and Thursdays, 7:15–8:00 p.m. Pacific, before class. Location near UW2 221 to be confirmed. |
 
 ### Prerequisites
 
-Complete **one** of the following: **CSS 133, CSS 143, CSE 143, CSS 162, or CSS 173**. The [UW Bothell course catalog](https://www.washington.edu/students/crscatb/css.html) lists these alternatives.
+You need **one** of these [prerequisites](https://www.washington.edu/students/crscatb/css.html) to take CSS 360.
+
+CSS 133 · CSS 143 · CSE 143 · CSS 162 · CSS 173
 
 ### Class communication
 
@@ -69,18 +74,16 @@ Complete **one** of the following: **CSS 133, CSS 143, CSE 143, CSS 162, or CSS 
 
 ### Why learn software engineering?
 
-In a typical programming assignment, someone has already defined the problem, written the requirements, set the deadline, and decided how to grade your work.
-
-In industry, figuring out all four might be your job.
+Most programming assignments come with a problem, requirements, a deadline, and a way to measure success. On the job, figuring out all four might be up to you.
 
 > “In a world where code generation has become cheap, what has become hard is verification.”  
 > **Satya Nadella**, Microsoft CEO, on [“Software engineering after code becomes cheap”](https://www.youtube.com/watch?v=0NE89Nzfk20&t=770s), *The Pragmatic Engineer* podcast.
 
-AI can help you build a solution faster. You’re still responsible for deciding whether you’re solving the right problem, whether the solution works, and whether your team can afford to maintain it.
-
-**That’s where engineering judgment comes in.**
+The hard part is choosing what will serve a project over its lifetime, often before you have all the facts.
 
 ### What is software engineering?
+
+[UW Bothell](#uw-bothells-perspective) · [Google](#googles-perspective) · [Gergely Orosz](#gergely-oroszs-perspective) · [Frederick Brooks](#the-mythical-man-month-perspective) · [CSS 360 B](#our-perspective-at-css-360-b)
 
 #### UW Bothell’s perspective
 
@@ -107,7 +110,7 @@ CSS 360 surveys the processes, tools, and techniques used in software developmen
 <details>
 <summary>From problem discovery to delivery</summary>
 
-For Gergely Orosz, author of [*The Software Engineer’s Guidebook*](#textbooks-and-readings), the work begins with understanding a problem and gathering requirements. It continues as teams weigh alternatives, ship a solution, and adapt it as needs change.
+Gergely Orosz, author of [*The Software Engineer’s Guidebook*](#textbooks-and-readings), follows a team from understanding a problem and gathering requirements to weighing options, shipping, and adapting as needs change.
 
 </details>
 
@@ -116,9 +119,11 @@ For Gergely Orosz, author of [*The Software Engineer’s Guidebook*](#textbooks-
 <details>
 <summary>Essential and accidental complexity</summary>
 
-In [“The Tar Pit”](https://www.oreilly.com/library/view/mythical-man-month-the/0201835959/ch01.xhtml), the opening chapter of *The Mythical Man-Month*, Frederick Brooks asks what it takes to turn a program that works for its author into software that other people can use, maintain, and integrate into a larger system. If O’Reilly asks you to sign in, try [Brown’s chapter PDF](https://cs.brown.edu/courses/cs190/2008/documents/mmm/chapter1.pdf).
+In [“The Tar Pit”](https://www.oreilly.com/library/view/mythical-man-month-the/0201835959/ch01.xhtml), Frederick Brooks asks what it takes to turn a program that works for its author into software others can use, maintain, and integrate. If O’Reilly requires a login, try [Brown’s chapter PDF](https://cs.brown.edu/courses/cs190/2008/documents/mmm/chapter1.pdf).
 
-In his essay [“No Silver Bullet”](https://courses.cs.duke.edu/compsci408s/spring13/readings/no_silver_bullet.pdf), Brooks distinguishes between **essential complexity**, which comes from the problem itself, and **accidental complexity**, which comes from how we build the solution. Suppose you’re building a course registration system. AI can help you write the code for a waitlist. But who gets the next open seat when one student joined the list first and another needs the course to graduate? As an engineer, you need to uncover that conflict, work with the people responsible for the policy, and verify that the system applies it correctly.
+In [“No Silver Bullet”](https://courses.cs.duke.edu/compsci408s/spring13/readings/no_silver_bullet.pdf), Brooks separates **essential complexity** (the problem itself) from **accidental complexity** (how we build the solution).
+
+Take a course waitlist. Who gets the last seat, the student who signed up first or the one who needs it to graduate? A better framework won’t settle that. You need to work with the people who set the policy, then verify that the software follows it.
 
 </details>
 
@@ -127,89 +132,59 @@ In his essay [“No Silver Bullet”](https://courses.cs.duke.edu/compsci408s/sp
 <details>
 <summary>Five questions to ask about a product</summary>
 
-“How do we build it?” is one question. Here are five more we’ll ask throughout the quarter.
-
-**Is this worth building?**
-
-- What problem are we solving, and for whom?
-- Can we solve it without writing new software?
-
-**Can we actually build it?**
-
-- What constraints do we face? What trade-offs are we making?
-- How do we build it together, on time and within budget?
-
-**It works on my machine. Is that good enough?**
-
-- How do we know it works under real-world conditions?
-- What happens when it fails? How do we recover?
-
-**It works today. Will it still work tomorrow?**
-
-- What happens when ten users become ten million?
-- What happens when requirements change?
-- Who will maintain it, and at what cost?
-
-**We shipped it. Did we actually solve the problem?**
-
-- Are people using it?
-- Has it made their lives any better?
-- How do we know?
+1. **Is it worth building?** Who needs it? Could we solve the problem without new software?
+2. **Can we build it?** What trade-offs will keep us on schedule and within budget?
+3. **It works on my machine. Is that enough?** How will we test it in real conditions and recover when it fails?
+4. **Will it still work tomorrow?** What if ten users become ten million? Who maintains it as requirements change, and at what cost?
+5. **Did we solve the problem?** Who’s using it, and how can we tell whether it helped?
 
 </details>
 
 ### Course learning objectives
 
-By the end of this course, you should be able to:
+By the end of the quarter, you should be able to do the following.
 
-- **Define a problem.** Interview users, gather requirements, and determine what belongs in a minimum viable product (MVP).
-- **Design a solution.** Evaluate alternatives, make trade-offs, and create mockups and prototypes.
-- **Deliver as a team.** Plan and manage work, collaborate through GitHub, review code, and resolve disagreements.
-- **Evaluate quality.** Write maintainable code, design automated tests, and assess whether a solution meets its requirements and users’ needs.
-- **Operate and evolve software.** Account for security, performance, deployment, monitoring, and recovery from failures.
-- **Communicate engineering decisions.** Explain and defend your choices to technical and nontechnical audiences.
-- **Take ownership.** Identify risks, communicate problems, follow through on commitments, and take responsibility for the results of your work.
+- **Define a problem.** Interview users, gather requirements, and decide what belongs in a minimum viable product (MVP).
+- **Design a solution.** Compare alternatives, weigh trade-offs, and build mockups and prototypes.
+- **Deliver as a team.** Plan work, collaborate on GitHub, review code, and resolve disagreements.
+- **Evaluate quality.** Write maintainable code and automated tests. Check the result against requirements and users’ needs.
+- **Operate and evolve software.** Plan for security, performance, deployment, monitoring, and recovery.
+- **Explain decisions.** Defend your choices to technical and nontechnical audiences.
+- **Take ownership.** Flag risks early, follow through on commitments, and take responsibility for the results.
 
 > **Possible side effects of taking CSS 360**
 >
-> - You can no longer use an app or website without mentally reviewing what works, what doesn’t, and what you would have done differently.
-> - You submit a form, get “Invalid input,” and immediately take it personally. *Which input? You clearly know. Tell me.*
-> - You become surprisingly opinionated about font sizes, color contrast, spacing, and layout. That button is three pixels too far to the left.
-> - You encounter a terrible UI on Amazon or Facebook and wonder how a company with thousands of engineers managed to ship this.
-> - You start suspecting you’re in the losing group of somebody’s A/B test.
-> - You enter February 29 into every date picker you meet, just to see what happens.
-> - You start timing slow apps. Sometimes you open the developer tools halfway through ordering lunch.
-> - You hear “It’s a tiny change” and immediately wonder how many other things might break.
-> - You catch yourself asking what problem a feature solves before volunteering to build it.
-> - You read a piece of code, wonder who on earth wrote it, and check the Git history. It was you.
-> - You develop a newfound appreciation for software that quietly does exactly what you expect it to do.
+> - You start mentally redesigning every app you open. The font is tiny, the contrast is awful, and that button is three pixels too far left.
+> - You take “Invalid input” personally. *Which input? You clearly know. Tell me.*
+> - You see a baffling layout on Amazon or Facebook and suspect you’re in the losing group of an A/B test.
+> - You try February 29 in every date picker, just to see what happens.
+> - You open the developer tools halfway through ordering lunch to see what’s taking so long.
+> - Someone says “It’s a tiny change.” You wonder what else might break.
+> - You check the Git history to see who wrote that code. It was you.
+> - You appreciate software that quietly does exactly what you expected.
 > - You get to the end of this list and think, “How could I make this easier to read?”
 
 ### How this course is structured
 
-The hard truth is that most of us don’t really care about software engineering best practices until we’ve “touched the hot stove” ourselves. That’s why we’ll start with the **One-Week Startup Tour**. You’ll tackle a customer’s problem on a tight deadline, then look back at the choices your team made.
+Most of us need to touch the hot stove before we care about best practices. In the **One-Week Startup Tour**, you’ll tackle a customer’s problem on a tight deadline, then look back at the decisions you made.
 
-Over the quarter, we’ll trace how responsibilities change from Software Engineer I to Software Engineer II, Senior Software Engineer, and Tech Lead. You’ll practice full-stack development and consider how project managers and product managers approach the same problems.
+We’ll follow a career from Software Engineer I to Software Engineer II, Senior Software Engineer, and Tech Lead. With each step, more of the decision is yours.
 
-Here’s how the work changes as you take on more responsibility.
+1. Someone tells you what to build and how.
+2. You know what to build. You figure out how.
+3. You know the problem. You decide what to build.
+4. You decide which problems are worth solving.
 
-- First, someone tells you what to build and how to build it.
-- Then, someone tells you what to build, and you figure out how.
-- Then, someone tells you the problem, and you figure out what to build.
-- Eventually, you’re expected to figure out which problems are worth solving in the first place.
-
-You’ll follow this progression in class, on assignments, and in your final team project. My hope is that when a familiar problem comes up on the job, you’ll think, **“I got this. I’ve seen it.”**
+You’ll practice full-stack development and see how project managers and product managers approach the same decisions. My hope is that when a familiar problem comes up on the job, you’ll think, **“I got this. I’ve seen it.”**
 
 ### What to expect in class
 
-You’ll spend much of class building software solutions to real-world problems and reviewing your decisions. Most topics follow the same four steps.
+You’ll spend most of class building software solutions and reviewing your decisions. Here’s how a typical topic unfolds.
 
-1. **Lecture.** I’ll introduce the ideas and techniques you’ll try that day.
-2. **Project.** You’ll apply them to a small project and make trade-offs along the way.
-3. **Review.** What surprised you? Compare approaches with classmates and decide what you’d do differently next time.
-4. **Reading.** I’ll suggest optional readings so you can compare experienced engineers’ advice with what you just tried.
-
-Learning the tools is often the easy part. The real challenge is deciding when and how to use them, understanding the trade-offs, and making decisions that serve a project throughout its lifetime, often with incomplete information.
+1. **Lecture.** I’ll introduce a technique.
+2. **Project.** You’ll try it on a real-world problem.
+3. **Review.** Compare approaches with classmates. What surprised you? What would you change?
+4. **Reading.** See how experienced engineers approached the same problem. These readings are optional.
 
 ## 3. Course schedule
 
@@ -217,15 +192,15 @@ Learning the tools is often the easy part. The real challenge is deciding when a
 
 | Week | Dates | Topics | Exams and project dates |
 |---|---|---|---|
-| 1 | Jan 5, 7 | Course overview, One-Week Startup Tour, and process modeling | |
-| 2 | Jan 12, 14 | Programming setup, Git, GitHub, pull requests, and code review | |
+| 1 | Jan 5, 7 | Course overview, One-Week Startup Tour, Java and Git setup, process modeling | |
+| 2 | Jan 12, 14 | Development environment setup, Git, GitHub, pull requests, and code review | |
 | 3 | Jan 19, 21 | User discovery, requirements, project management, and lifecycle models | |
 | 4 | Jan 26, 28 | Project management guest lecture, testing, and advanced testing | |
 | 5 | Feb 2, 4 | Advanced testing (cont.) and code quality | Midterm: Feb 4 |
 | 6 | Feb 9, 11 | UI/UX, designer guest lecture, and improv | |
-| 7 | Feb 16, 18 | Communication, presentation, guest lecture, and final-project kickoff | Final project kickoff: Feb 18 |
+| 7 | Feb 16, 18 | Communication, presentations, and guest lecture | Final project kickoff: Feb 18 |
 | 8 | Feb 23, 25 | Security, performance, delivery, operations, and observability | |
-| 9 | Mar 2, 4 | Final-project work (cont.) | |
+| 9 | Mar 2, 4 | Team project work | |
 | 10 | Mar 9, 11 | Course review | Final project presentations: Mar 11 |
 | Finals week | Mar 18 | | Final exam: Mar 18 |
 
@@ -233,9 +208,9 @@ Learning the tools is often the easy part. The real challenge is deciding when a
 
 ### Grade distribution
 
-The following coursework weights are **provisional**.
+**Grade weights are provisional.**
 
-| Coursework | Grading percentage |
+| Coursework | Weight |
 |---|---:|
 | Assignments | 30% |
 | Final team project | 20% |
@@ -245,89 +220,92 @@ The following coursework weights are **provisional**.
 | Class participation and small assignments | 5% |
 | **Total** | **100%** |
 
-I’ll share assignment policies, project requirements, milestones, and grading criteria as the quarter progresses.
-
 ### Lectures
 
-I’ll do my best to record each lecture on Zoom. Recordings are usually available within two hours after class, but I can’t guarantee a recording or a posting time.
+I’ll try to record each lecture on Zoom. Recordings usually appear within two hours after class, but I can’t guarantee a recording or a posting time.
 
 ### Assignments
 
-Assignments cover topics such as code review, security, performance, UI/UX, and monitoring. You’ll find instructions and rubrics in the [private assignments repository](https://github.com/a-teaching-goose/UWB-CSS-360B-2027-Winter-Assignments). Sign in with the GitHub account you use for class. Check Canvas for deadlines and submission details. Late work carries a point penalty. Details will follow.
+You’ll work on code review, security, performance, UI/UX, and monitoring.
+
+- **GitHub** · Sign in with your class account for [instructions and rubrics](https://github.com/a-teaching-goose/UWB-CSS-360B-2027-Winter-Assignments).
+- **[Canvas](https://canvas.uw.edu/courses/1964354/assignments)** · Check deadlines and submission instructions.
+- **Late work** · A point penalty applies. I’ll share details as the quarter progresses.
 
 ### Quizzes
 
-Quizzes account for a provisional **10%** of the course grade.
+Quizzes may take place in class. See the [grade distribution](#grade-distribution) and [AI policy](#responsible-use-of-ai-tools).
 
 ### Midterm and final exams
 
 Both exams are **in person and closed book**.
 
-- **Midterm:** Thursday, February 4. One hour, covering material taught through the midterm.
-- **Final exam:** Thursday, March 18. Two hours, covering the entire quarter. The expected time is 8:00–10:00 p.m. Pacific, subject to confirmation.
+| Exam | Date and time (Pacific) | Coverage |
+| --- | --- | --- |
+| Midterm | Thursday, February 4 · One hour | Material taught through the midterm |
+| Final | Thursday, March 18 · 8:00–10:00 p.m. (two hours, time subject to confirmation) | Entire quarter |
+
+I’ll announce additional exam rules.
 
 ### Final team project
 
 > **Think it. Build it. Ship it.**
 
-From the **February 18** kickoff to the **March 11** presentations, your team will bring together user discovery, design, implementation, testing, and delivery.
+Your team will take a product from user discovery through design, implementation, testing, and delivery. We kick off **February 18** and present **March 11**. I’ll share requirements, milestones, and grading criteria as the quarter progresses.
 
 ### Grading rubric
 
-The provisional percentage-to-grade conversion is shown below. For example, 95% corresponds to 4.0 and 75% corresponds to 2.0.
+The conversion below is provisional. For example, 95% earns a 4.0 and 75% earns a 2.0.
 
 ![Provisional percentage-to-grade conversion table](https://github.com/user-attachments/assets/01a666dc-b2aa-4c5e-ba1b-f432ebce6668)
 
-UW Bothell uses numerical grades from 4.0 to 0.7, plus 0.0. See the [undergraduate grading scale](https://www.uwb.edu/catalog/grades) for the corresponding letter grades.
+UW Bothell uses numerical grades from 4.0 to 0.7, plus 0.0. See the [undergraduate grading scale](https://www.uwb.edu/catalog/grades) for letter equivalents.
 
-**Possible exam adjustment.** If an exam proves harder than intended, I may adjust scores or grading thresholds after reviewing the results. I’ll explain any adjustment and how I calculated it.
-
-Additional exam rules and the final grading rubric will be announced.
+**Exam adjustments.** If an exam proves harder than intended, I may adjust scores or thresholds after reviewing the results. I’ll explain any adjustment and how I calculated it. I’ll announce the final rubric separately.
 
 ## 5. Course materials and tools
 
 ### Textbooks and readings
 
-**Main textbook (optional)** Gergely Orosz, [*The Software Engineer’s Guidebook*](https://www.engguidebook.com/).
+**Recommended textbook** · Gergely Orosz, [*The Software Engineer’s Guidebook*](https://www.engguidebook.com/). It’s optional, but I recommend reading or listening to the whole book. It follows the same career progression we’ll explore in class. Revisit the chapters on teamwork after you’ve led a project.
 
-I strongly recommend reading or listening to the entire book. It follows a career progression similar to ours and offers practical advice on working with teammates, delivering software, and taking on greater responsibility. It’s also a book worth revisiting as your career progresses.
+- **Read** · Check [UW Libraries](https://guides.lib.uw.edu/bothell/FAQ/ebooks) for [O’Reilly access](https://www.oreilly.com/library/view/the-software-engineers/9789083381831/) or [buy the ebook from the author](https://gergelyorosz.gumroad.com/l/engguidebook).
+- **Listen** · [Spotify audiobook](https://open.spotify.com/show/3fZG88euBSGgWx9bpsnwJG). Availability and listening limits depend on your plan and location.
 
-You can check [UW Libraries](https://guides.lib.uw.edu/bothell/FAQ/ebooks) for online access to the [O’Reilly edition](https://www.oreilly.com/library/view/the-software-engineers/9789083381831/), or purchase the ebook from the [author](https://gergelyorosz.gumroad.com/l/engguidebook). The audiobook is also available on [Spotify](https://open.spotify.com/show/3fZG88euBSGgWx9bpsnwJG); availability and listening allowances depend on your plan and location.
-
-**Conversations with Gergely Orosz:**
+**Conversations with Gergely Orosz**
 
 - [Gergely Orosz reflects on *The Software Engineer’s Guidebook*](https://www.youtube.com/watch?v=U3VM_0YcSL4), *Book Overflow* on YouTube.
 - [Growing as a software engineer](https://podcasts.apple.com/il/podcast/growing-as-a-software-engineer-interview/id341623264?i=1000501135885), *The Changelog*.
 - [Software engineering after code becomes cheap](https://www.youtube.com/watch?v=0NE89Nzfk20), *The Pragmatic Engineer*. Orosz interviews Satya Nadella about AI, verification, and the changing work of software engineers.
 
-**Optional readings:**
+**Optional readings by topic**
 
-- Rob Fitzpatrick, *The Mom Test*, for user discovery and interviews.
-- Titus Winters, Tom Manshreck, and Hyrum Wright, *Software Engineering at Google*, for software engineering practices. [Free online edition](https://abseil.io/resources/swe-book/html/toc.html).
-- Robert C. Martin, *Clean Code*, for readable and maintainable code. [Free publisher sample](https://ptgmedia.pearsoncmg.com/images/9780132350884/samplepages/9780132350884.pdf) (not the full book).
-- Geoffrey A. Moore, *Crossing the Chasm*, for understanding how new products reach customers.
-- Don Norman, *The Design of Everyday Things*, for human-centered design.
-- Jon Yablonski, *Laws of UX*, for usability and design principles. [Free companion website](https://lawsofux.com/).
-- [Learn Go with Tests](https://quii.gitbook.io/learn-go-with-tests/), for testing and TDD using Go; its principles also apply to Python and Java.
+| Topic | Reading |
+| --- | --- |
+| User interviews | Rob Fitzpatrick, *The Mom Test* |
+| Engineering practices | Titus Winters, Tom Manshreck, and Hyrum Wright, [*Software Engineering at Google*](https://abseil.io/resources/swe-book/html/toc.html) (free) |
+| Maintainable code | Robert C. Martin, *Clean Code* · [Free sample](https://ptgmedia.pearsoncmg.com/images/9780132350884/samplepages/9780132350884.pdf) |
+| Reaching customers | Geoffrey A. Moore, *Crossing the Chasm* |
+| Human-centered design | Don Norman, *The Design of Everyday Things* |
+| Usability | Jon Yablonski, *Laws of UX* · [Companion site](https://lawsofux.com/) |
+| Test-driven development | [Learn Go with Tests](https://quii.gitbook.io/learn-go-with-tests/) · The ideas also apply to Python and Java. |
 
 ### Computer and development tools
 
-You’ll need a computer and an internet connection. We’ll use **Python, Java, Git, GitHub, and AWS** and set up your development environment in Week 2.
-
-I’ll share details about required software, accounts, and AWS costs.
+You’ll need a computer with internet access. We’ll start [Java and Git setup in Week 1](https://github.com/a-teaching-goose/UWB-CSS-360B-2027-Winter-Assignments/blob/main/one-week-startup/milestone-1-2027-01-07.md) and continue setup in Week 2. We’ll also use GitHub, Python, and AWS. I’ll share software and account requirements and details about AWS costs.
 
 #### Recommended development environments
 
-These tools are free to use on **macOS and Windows**. If you already have a setup you like, feel free to use it.
+These options are free on macOS and Windows. You can use your own setup.
 
-- I recommend using **Java** in [IntelliJ IDEA](https://www.jetbrains.com/idea/download/) with JDK 21 for the One-Week Startup database. The free Community Edition features are now part of the standard download.
-- For **Python**, I use [PyCharm](https://www.jetbrains.com/pycharm/download/) in class. You can keep using its core features for free after the Pro trial ends. If you prefer [VS Code](https://code.visualstudio.com/download), follow [Microsoft’s Python setup guide](https://code.visualstudio.com/docs/python/python-tutorial) to install Python and the Python extension.
+- **Java** · I recommend [IntelliJ IDEA](https://www.jetbrains.com/idea/download/) with JDK 21 for One-Week Startup. The standard download includes the free Community Edition features.
+- **Python** · I use [PyCharm](https://www.jetbrains.com/pycharm/download/) in class. Its core features stay free after the Pro trial. Prefer [VS Code](https://code.visualstudio.com/download)? Follow [Microsoft’s Python setup guide](https://code.visualstudio.com/docs/python/python-tutorial).
 
 ## 6. Course policies
 
 ### Attendance
 
-Class attendance is not mandatory, but it is strongly recommended. You are responsible for learning the material covered in class, including material not found in the readings. In-class activities and quizzes may be part of the coursework.
+Attendance is optional and strongly encouraged. You’re responsible for everything covered in class, including material outside the readings. In-class activities and quizzes may count toward your grade.
 
 ### Responsible use of AI tools
 
@@ -337,42 +315,39 @@ Before you’ve even landed your first software job, you’re already managing a
 
 Good luck.
 
-Working with AI increasingly resembles managing a developer. You define tasks, communicate expectations, review the work, and decide whether it meets your requirements.
-
-This is another step in the evolution of abstraction. Compilers freed us from writing assembly. AI increasingly frees us from writing individual functions, classes, and even entire applications.
+Like a manager, you define tasks, explain what success looks like, and review the work. Think of this as another level of abstraction. A compiler handles low-level instructions. With AI, you can describe what an entire function, class, or application should do.
 
 > **The higher the level of abstraction, the more responsibility shifts toward specifying intent and evaluating results.**
 
 **So, can I use AI in this class? How much?**
 
-Yes. **As much as you can take responsibility for.**
-
-You must understand what you submit, explain your engineering decisions, and verify that your solution actually solves the problem.
+**As much as you can take responsibility for**, within each assignment’s rules. Understand what you submit, explain your decisions, and verify that your solution solves the problem.
 
 > **You can delegate the work. You cannot delegate the responsibility.**
 
-Briefly disclose how you used AI. Assignment-specific restrictions apply. AI is prohibited on quizzes and exams.
+Briefly disclose how you used AI. **AI is prohibited on quizzes and exams.**
 
 ### Academic integrity and collaboration
 
-- For individual assignments, you may discuss the problem and help each other debug, but write your own work. Ask the instructor if you are unsure what collaboration is allowed.
-- For team assignments and the final team project, collaborate with your teammates as directed and accurately represent your own contributions.
-- Do not collaborate on quizzes or exams.
-- Credit the work and ideas of others. Academic misconduct may be reported through the university process. See [UW Bothell academic integrity guidance](https://www.uwb.edu/stem/undergraduate/resources/policies-and-procedures).
+- **Individual assignments.** Discuss the problem and help each other debug. Submit your own work. If you’re unsure what’s allowed, ask me.
+- **Team assignments and final project.** Collaborate as directed and describe your own contributions accurately.
+- **Quizzes and exams.** Work alone.
+- **All coursework.** Credit other people’s ideas and work. Academic misconduct may be reported through the university process. See [UW Bothell’s academic integrity guidance](https://www.uwb.edu/stem/undergraduate/resources/policies-and-procedures).
 
 ### Classroom conduct
 
-Questions, participation, and different perspectives are welcome. Please respect your classmates, use devices for class activities, avoid distracting others, and silence your phone. If you need to take a call, arrive late, or leave early, please do so quietly.
+Bring your questions and perspectives. Respect classmates, use devices for class activities, and silence your phone. If you need to take a call, arrive late, or leave early, please do so quietly.
 
 ## 7. Accommodations and student support
 
 ### Disability accommodations
 
-If you have established accommodations, activate them through MyDRS and contact the instructor so we can discuss how they apply in this class. If you need accommodations, contact [Disability Resources for Students](https://www.uwb.edu/student-affairs/drs) at [uwbdrs@uw.edu](mailto:uwbdrs@uw.edu) or 425-352-5426.
+- **Already have accommodations?** Activate them through MyDRS and contact me to discuss how they apply in class.
+- **Need accommodations?** Contact [Disability Resources for Students](https://www.uwb.edu/student-affairs/drs) at [uwbdrs@uw.edu](mailto:uwbdrs@uw.edu) or 425-352-5426.
 
 ### Religious accommodations
 
-UW provides reasonable accommodation for absences or significant hardship due to faith, conscience, or organized religious activities. See the [UW religious accommodations policy](https://registrar.washington.edu/staff-faculty/religious-accommodations-policy/) and submit the request during the first two weeks of the course, as described in the policy.
+UW provides reasonable accommodation for absences or significant hardship due to faith, conscience, or organized religious activities. See the [UW religious accommodations policy](https://registrar.washington.edu/staff-faculty/religious-accommodations-policy/) and submit the request **during the first two weeks of the course**.
 
 ### Weather and emergency preparedness
 
@@ -380,6 +355,6 @@ For weather-related campus closures, check the [UW Bothell website](https://www.
 
 ### Student support
 
-Students of all backgrounds and experiences are welcome. Veteran students are welcome to contact the instructor about support in their transition to higher education.
+Students of all backgrounds and experiences are welcome. If you’re a veteran transitioning to higher education, contact me for support.
 
 For academic support, counseling, accessibility, safety, and additional resources, see [UW Bothell School of STEM undergraduate policies and resources](https://www.uwb.edu/stem/undergraduate/resources/policies-and-procedures).
