@@ -339,7 +339,15 @@ Think of AI-assisted coding as another level of abstraction. When you write Java
 
 > **The higher the level of abstraction, the more responsibility shifts toward specifying intent and evaluating results.**
 
-Whether AI helped you debug one line or wrote most of the implementation, you should be able to answer these questions about your submission.
+**Congratulations. You’ve been promoted to management.**
+
+Somehow, before you’ve even landed your first software job, you’re already managing a developer who works around the clock, knows dozens of programming languages, and occasionally delivers complete nonsense with remarkable confidence.
+
+Good luck.
+
+You’ll need to break the work into manageable tasks, explain the constraints, and decide what counts as done. That’s where your technical judgment comes in. When your developer says “All tests passed,” can you tell whether the tests covered what the user actually needed?
+
+Whether AI helped you debug one line or wrote most of the implementation, be ready to answer these questions.
 
 - What problem are you solving, and for whom?
 - Why did you choose this approach? What trade-offs did you make?
