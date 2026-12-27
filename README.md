@@ -331,15 +331,24 @@ Class attendance is not mandatory, but it is strongly recommended. You are respo
 
 ### Responsible use of AI tools
 
-**No one likes AI slop.**
+**Can I use AI? How much?**
 
-AI tools can help you explore ideas, clarify concepts, practice, and debug.
+Yes, on assignments unless the instructions say otherwise. **Use as much AI as you can take responsibility for.** Do not use AI on quizzes, exams, or other assessments that prohibit it.
 
-- Review, understand, and verify what you submit. You are responsible for your work, including anything produced with AI.
-- Be transparent about AI assistance. Include a brief note describing how you used it.
-- You may use AI to help with assignments unless the instructions say otherwise.
-- Do not use AI on quizzes, exams, or other assessments that prohibit it.
-- If you are unsure how to use a tool or interpret its output, ask for help in class or during office hours.
+Think of AI-assisted coding as another level of abstraction. When you write Java or C++, you leave the low-level instructions to a compiler. With AI, you can describe what a function, a class, or even an entire application should do. AI can also make assumptions you never intended, especially when you leave details out.
+
+> **The higher the level of abstraction, the more responsibility shifts toward specifying intent and evaluating results.**
+
+Whether AI helped you debug one line or wrote most of the implementation, you should be able to answer these questions about your submission.
+
+- What problem are you solving, and for whom?
+- Why did you choose this approach? What trade-offs did you make?
+- How did you verify that it works and meets the user’s needs?
+- Where might it fail, and how would you fix or improve it?
+
+Review and understand everything you submit. **If you used AI, include a brief note describing how you used it.** If you’re unsure how to use a tool or interpret its output, ask in class or during office hours.
+
+**You can delegate the work. You cannot delegate the responsibility.**
 
 Assignment-specific instructions, including those for the final team project, will be provided.
 
