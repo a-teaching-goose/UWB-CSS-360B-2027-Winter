@@ -331,34 +331,27 @@ Class attendance is not mandatory, but it is strongly recommended. You are respo
 
 ### Responsible use of AI tools
 
-**Can I use AI? How much?**
-
-Yes, on assignments unless the instructions say otherwise. **Use as much AI as you can take responsibility for.** Do not use AI on quizzes, exams, or other assessments that prohibit it.
-
-Think of AI-assisted coding as another level of abstraction. When you write Java or C++, you leave the low-level instructions to a compiler. With AI, you can describe what a function, a class, or even an entire application should do. AI can also make assumptions you never intended, especially when you leave details out.
-
-> **The higher the level of abstraction, the more responsibility shifts toward specifying intent and evaluating results.**
-
 **Congratulations. You’ve been promoted to management.**
 
-Somehow, before you’ve even landed your first software job, you’re already managing a developer who works around the clock, knows dozens of programming languages, and occasionally delivers complete nonsense with remarkable confidence.
+Before you’ve even landed your first software job, you’re already managing a developer who works around the clock, knows dozens of programming languages, and occasionally delivers complete nonsense with remarkable confidence.
 
 Good luck.
 
-You’ll need to break the work into manageable tasks, explain the constraints, and decide what counts as done. That’s where your technical judgment comes in. When your developer says “All tests passed,” can you tell whether the tests covered what the user actually needed?
+Working with AI increasingly resembles managing a developer. You define tasks, communicate expectations, review the work, and decide whether it meets your requirements.
 
-Whether AI helped you debug one line or wrote most of the implementation, be ready to answer these questions.
+This is another step in the evolution of abstraction. Compilers freed us from writing assembly. AI increasingly frees us from writing individual functions, classes, and even entire applications.
 
-- What problem are you solving, and for whom?
-- Why did you choose this approach? What trade-offs did you make?
-- How did you verify that it works and meets the user’s needs?
-- Where might it fail, and how would you fix or improve it?
+> **The higher the level of abstraction, the more responsibility shifts toward specifying intent and evaluating results.**
 
-Review and understand everything you submit. **If you used AI, include a brief note describing how you used it.** If you’re unsure how to use a tool or interpret its output, ask in class or during office hours.
+**So, can I use AI in this class? How much?**
+
+Yes. **As much as you can take responsibility for.**
+
+You must understand what you submit, explain your engineering decisions, and verify that your solution actually solves the problem.
 
 > **You can delegate the work. You cannot delegate the responsibility.**
 
-Assignment-specific instructions, including those for the final team project, will be provided.
+Briefly disclose how you used AI. Assignment-specific restrictions apply. AI is prohibited on quizzes and exams.
 
 ### Academic integrity and collaboration
 
