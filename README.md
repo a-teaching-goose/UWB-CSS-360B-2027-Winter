@@ -356,7 +356,7 @@ Whether AI helped you debug one line or wrote most of the implementation, be rea
 
 Review and understand everything you submit. **If you used AI, include a brief note describing how you used it.** If you’re unsure how to use a tool or interpret its output, ask in class or during office hours.
 
-**You can delegate the work. You cannot delegate the responsibility.**
+> **You can delegate the work. You cannot delegate the responsibility.**
 
 Assignment-specific instructions, including those for the final team project, will be provided.
 
